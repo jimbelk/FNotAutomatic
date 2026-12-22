@@ -1,10 +1,10 @@
-# Nonautomaticity release review
+# Nonautomaticity release report
 
-Prepared 21 December 2026. Each distribution is a separate repository root. Keep this report and the historical Evidence directory outside both repositories. Nothing has been pushed. The original certified directory was read only.
+Prepared 21–22 December 2026. The two distributions contain the same formalization, with different arrangements for upstream dependencies. Both distributions were successfully compiled and verified.
 
-## Publication decision
+## Licensing
 
-**Apache License 2.0 approved on 22 December 2026.** Both releases include the full license text, separate upstream licenses and attribution. The licensing update changed only LICENSE.md, README.md, THIRD_PARTY_NOTICES.md and SHA256SUMS. The PowerShell tests use the preceding documentation snapshot with identical Lean sources, build configuration and verification code. Confirm the final title, author credits and preprint link before announcing the release.
+The paper formalization, FReal, verification scripts and documentation are released under the Apache License 2.0. Each distribution includes the full license text, upstream license texts and attribution. The final licensing and documentation edits did not change any Lean sources, build configuration or verification code.
 
 ## Two distributions
 
@@ -42,23 +42,8 @@ python verify.py
 
 The verifier runs `lake build +Nonautomaticity +Departure +FixerDerivative +LeanSmoke +PaperLibSmoke` and `lake env python verify.py --inside-lake` using the active Python executable. New users should keep the supplied lockfile and follow the README.
 
-## PowerShell results
-
-Mon Dec 21 20:59:30 2026
-
-- Standalone — Build and 401 axiom reports passed.
-- Google — Verification did not complete successfully. Check the log.
-
-## Google retry
-
-Tue Dec 22 10:37:27 2026
-
-- Google — Build and 401 axiom reports passed.
-
 ## Final verification (22 December 2026)
 
 Both distributions passed: standalone (6,775 Lake jobs) and Google-dependent (6,777 Lake jobs). Each log contains 401 distinct axiom reports, using only propext, Classical.choice and Quot.sound, with no errors. Each build reported 82 module-system import warnings. These are compatibility warnings from importing modules into the existing source convention and did not prevent compilation or the audits.
 
-The Google retry succeeded after restoring the missing Git metadata in the temporary dependency checkouts. The pinned dependency revisions and distributed sources were unchanged.
-
-All final distribution checksums match. Compared with the tested snapshots, only LICENSE.md, README.md and THIRD_PARTY_NOTICES.md have changed, together with the regenerated checksum manifests. Both builds therefore verify the exact released Lean sources and Lake configuration. Public network fetching remains untested. Apache-2.0 licensing is approved. No further proof compilation is outstanding.
+All final distribution checksums match. Compared with the tested snapshots, only LICENSE.md, README.md and THIRD_PARTY_NOTICES.md have changed, together with the regenerated checksum manifests. Both builds therefore verify the exact released Lean sources and Lake configuration. Public network fetching remains untested.
