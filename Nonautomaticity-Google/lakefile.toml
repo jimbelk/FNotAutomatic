@@ -1,0 +1,17 @@
+name = "NonautomaticityGoogle"
+defaultTargets = ["PaperProof"]
+
+[[require]]
+name = "FormalPapers"
+git = "https://github.com/google-deepmind/formal-papers.git"
+rev = "4573418837ba257bb7b870b5536c64527b803642"
+
+[[lean_lib]]
+name = "PaperProof"
+roots = ["A10Audit", "A2Audit", "A3Audit", "A4Audit", "A5Audit", "A6Audit", "A7Audit", "A8Audit", "A9Audit", "AmenableFixers", "AsyncMachines", "Audit", "AutomaticBridge", "Avoidance", "BlockCuts", "Bounds", "Box", "CellSubdivision", "Cocycle", "CocycleAudit", "CompactPaths", "Comparison", "Departure", "DepthPump", "DepthReturns", "Divergence", "Endmarkers", "EscapeDynamics", "EscapeEvents", "EscapeNull", "Excursions", "FiniteNames", "FinitePrefixRange", "FiniteTrajectories", "FixerDerivative", "FixerTower", "GapRestrictions", "GeometricPumping", "GeometryAudit", "GridCounting", "IntervalRestrictions", "LeanSmoke", "LexSelector", "LineAvoidance", "LineSpace", "LineWords", "MultiplierBounds", "MultiplierCoding", "Nonautomaticity", "Obstruction", "ObstructionF", "PaperLibSmoke", "PathMeasure", "PathSpace", "PositionPump", "Proposition", "PumpGeometry", "Pumping", "RayMatching", "RayTranslation", "RecurrentGaps", "RecurrentInputs", "RegularCoding", "ReversePaths", "Separated", "SimultaneousRecurrence", "SubdivisionStages", "SyncMachines", "TextbookAutomaticity", "Tiles", "TranslationBarriers", "Trim", "TwoTapes", "UnitGaps", "WordBalls", "Words"]
+globs = ["A10Audit", "A2Audit", "A3Audit", "A4Audit", "A5Audit", "A6Audit", "A7Audit", "A8Audit", "A9Audit", "AmenableFixers", "AsyncMachines", "Audit", "AutomaticBridge", "Avoidance", "BlockCuts", "Bounds", "Box", "CellSubdivision", "Cocycle", "CocycleAudit", "CompactPaths", "Comparison", "Departure", "DepthPump", "DepthReturns", "Divergence", "Endmarkers", "EscapeDynamics", "EscapeEvents", "EscapeNull", "Excursions", "FiniteNames", "FinitePrefixRange", "FiniteTrajectories", "FixerDerivative", "FixerTower", "GapRestrictions", "GeometricPumping", "GeometryAudit", "GridCounting", "IntervalRestrictions", "LeanSmoke", "LexSelector", "LineAvoidance", "LineSpace", "LineWords", "MultiplierBounds", "MultiplierCoding", "Nonautomaticity", "Obstruction", "ObstructionF", "PaperLibSmoke", "PathMeasure", "PathSpace", "PositionPump", "Proposition", "PumpGeometry", "Pumping", "RayMatching", "RayTranslation", "RecurrentGaps", "RecurrentInputs", "RegularCoding", "ReversePaths", "Separated", "SimultaneousRecurrence", "SubdivisionStages", "SyncMachines", "TextbookAutomaticity", "Tiles", "TranslationBarriers", "Trim", "TwoTapes", "UnitGaps", "WordBalls", "Words"]
+
+[[lean_lib]]
+name = "FReal"
+roots = ["FReal", "FReal.Action", "FReal.Affine", "FReal.Binary", "FReal.Breaks", "FReal.Bump", "FReal.Cells", "FReal.Coordinates", "FReal.Dyadic", "FReal.Generators", "FReal.Model", "FReal.Slopes", "FReal.Support"]
+globs = ["FReal", "FReal.Action", "FReal.Affine", "FReal.Binary", "FReal.Breaks", "FReal.Bump", "FReal.Cells", "FReal.Coordinates", "FReal.Dyadic", "FReal.Generators", "FReal.Model", "FReal.Slopes", "FReal.Support"]

@@ -1,0 +1,2725 @@
+{
+  "boundaryImports": {
+    "Mathlib.Algebra.BigOperators.Fin": "mathlib",
+    "Mathlib.Algebra.BigOperators.Finsupp.Basic": "mathlib",
+    "Mathlib.Algebra.BigOperators.Group.Finset.Basic": "mathlib",
+    "Mathlib.Algebra.BigOperators.Group.Finset.Piecewise": "mathlib",
+    "Mathlib.Algebra.BigOperators.Group.List.Basic": "mathlib",
+    "Mathlib.Algebra.BigOperators.Ring.Finset": "mathlib",
+    "Mathlib.Algebra.EuclideanDomain.Int": "mathlib",
+    "Mathlib.Algebra.FiniteSupport.Defs": "mathlib",
+    "Mathlib.Algebra.Group.Action.Pointwise.Finset": "mathlib",
+    "Mathlib.Algebra.Group.Action.TypeTags": "mathlib",
+    "Mathlib.Algebra.Group.Defs": "mathlib",
+    "Mathlib.Algebra.Group.Equiv.Basic": "mathlib",
+    "Mathlib.Algebra.Group.Equiv.TypeTags": "mathlib",
+    "Mathlib.Algebra.Group.Nat.Even": "mathlib",
+    "Mathlib.Algebra.Group.Pointwise.Finset.Scalar": "mathlib",
+    "Mathlib.Algebra.Group.Prod": "mathlib",
+    "Mathlib.Algebra.Group.Subgroup.Lattice": "mathlib",
+    "Mathlib.Algebra.Group.Subgroup.ZPowers.Lemmas": "mathlib",
+    "Mathlib.Algebra.Group.Submonoid.Basic": "mathlib",
+    "Mathlib.Algebra.Group.TypeTags.Finite": "mathlib",
+    "Mathlib.Algebra.Group.TypeTags.Hom": "mathlib",
+    "Mathlib.Algebra.Group.ULift": "mathlib",
+    "Mathlib.Algebra.Order.BigOperators.Expect": "mathlib",
+    "Mathlib.Algebra.Order.BigOperators.Group.Finset": "mathlib",
+    "Mathlib.Algebra.Order.Group.Defs": "mathlib",
+    "Mathlib.Algebra.Order.Group.Int": "mathlib",
+    "Mathlib.Algebra.Order.Interval.Finset.Basic": "mathlib",
+    "Mathlib.Algebra.Order.Module.PositiveLinearMap": "mathlib",
+    "Mathlib.Algebra.Order.Monoid.Submonoid": "mathlib",
+    "Mathlib.Algebra.Order.Ring.Abs": "mathlib",
+    "Mathlib.Algebra.Order.Ring.Nat": "mathlib",
+    "Mathlib.Algebra.Ring.Action.Submonoid": "mathlib",
+    "Mathlib.Analysis.Calculus.Deriv.Add": "mathlib",
+    "Mathlib.Analysis.Calculus.Deriv.Basic": "mathlib",
+    "Mathlib.Analysis.Calculus.Deriv.MeanValue": "mathlib",
+    "Mathlib.Analysis.Calculus.Deriv.Mul": "mathlib",
+    "Mathlib.Analysis.Calculus.TangentCone.Real": "mathlib",
+    "Mathlib.Analysis.Complex.Basic": "mathlib",
+    "Mathlib.Analysis.Convex.Combination": "mathlib",
+    "Mathlib.Analysis.InnerProductSpace.PiL2": "mathlib",
+    "Mathlib.Analysis.LocallyConvex.Separation": "mathlib",
+    "Mathlib.Analysis.LocallyConvex.WeakDual": "mathlib",
+    "Mathlib.Analysis.Normed.Lp.lpSpace": "mathlib",
+    "Mathlib.Analysis.Normed.Module.Basic": "mathlib",
+    "Mathlib.Analysis.Normed.Module.WeakDual": "mathlib",
+    "Mathlib.Analysis.Normed.Operator.Basic": "mathlib",
+    "Mathlib.Analysis.Normed.Operator.BoundedLinearMaps": "mathlib",
+    "Mathlib.Analysis.Normed.Operator.Extend": "mathlib",
+    "Mathlib.Analysis.Normed.Operator.LinearIsometry": "mathlib",
+    "Mathlib.Analysis.Normed.Order.Lattice": "mathlib",
+    "Mathlib.Analysis.RCLike.Basic": "mathlib",
+    "Mathlib.Analysis.RCLike.ContinuousMap": "mathlib",
+    "Mathlib.Analysis.SpecificLimits.Basic": "mathlib",
+    "Mathlib.Basic.ENNReal.Inv": "mathlib",
+    "Mathlib.Basic.ENNReal.Real": "mathlib",
+    "Mathlib.Basic.Real.Basic": "mathlib",
+    "Mathlib.Computability.DFA": "mathlib",
+    "Mathlib.Computability.EpsilonNFA": "mathlib",
+    "Mathlib.Computability.NFA": "mathlib",
+    "Mathlib.Computability.RegularExpressions": "mathlib",
+    "Mathlib.Data.Finset.Image": "mathlib",
+    "Mathlib.Data.Finset.Lattice.Fold": "mathlib",
+    "Mathlib.Data.Finset.Max": "mathlib",
+    "Mathlib.Data.Finset.Range": "mathlib",
+    "Mathlib.Data.Finset.Sort": "mathlib",
+    "Mathlib.Data.Finset.SymmDiff": "mathlib",
+    "Mathlib.Data.Finsupp.Order": "mathlib",
+    "Mathlib.Data.Fintype.BigOperators": "mathlib",
+    "Mathlib.Data.Fintype.Option": "mathlib",
+    "Mathlib.Data.Fintype.Pi": "mathlib",
+    "Mathlib.Data.Fintype.Pigeonhole": "mathlib",
+    "Mathlib.Data.Fintype.Prod": "mathlib",
+    "Mathlib.Data.Fintype.Sigma": "mathlib",
+    "Mathlib.Data.Int.Interval": "mathlib",
+    "Mathlib.Data.List.ReduceOption": "mathlib",
+    "Mathlib.Data.Nat.Dist": "mathlib",
+    "Mathlib.Data.Nat.Factorization.Basic": "mathlib",
+    "Mathlib.Data.Nat.Totient": "mathlib",
+    "Mathlib.Data.Set.Finite.Basic": "mathlib",
+    "Mathlib.Data.Set.Finite.List": "mathlib",
+    "Mathlib.Data.Stream.Init": "mathlib",
+    "Mathlib.Data.Tree.Basic": "mathlib",
+    "Mathlib.FieldTheory.Finite.Basic": "mathlib",
+    "Mathlib.Geometry.Group.WordMetric": "mathlib",
+    "Mathlib.GroupTheory.Complement": "mathlib",
+    "Mathlib.GroupTheory.FiniteAbelian.Basic": "mathlib",
+    "Mathlib.GroupTheory.Finiteness": "mathlib",
+    "Mathlib.GroupTheory.GroupAction.FixingSubgroup": "mathlib",
+    "Mathlib.GroupTheory.GroupAction.Hom": "mathlib",
+    "Mathlib.GroupTheory.GroupAction.OfQuotient": "mathlib",
+    "Mathlib.GroupTheory.GroupAction.Pointwise": "mathlib",
+    "Mathlib.GroupTheory.Index": "mathlib",
+    "Mathlib.GroupTheory.NoncommPiCoprod": "mathlib",
+    "Mathlib.GroupTheory.OrderOfElement": "mathlib",
+    "Mathlib.GroupTheory.QuotientGroup.Basic": "mathlib",
+    "Mathlib.GroupTheory.SemidirectProduct": "mathlib",
+    "Mathlib.GroupTheory.Solvable": "mathlib",
+    "Mathlib.GroupTheory.Subgroup.Centralizer": "mathlib",
+    "Mathlib.GroupTheory.Torsion": "mathlib",
+    "Mathlib.Logic.Equiv.Basic": "mathlib",
+    "Mathlib.MeasureTheory.Function.Holder": "mathlib",
+    "Mathlib.MeasureTheory.Function.LocallyIntegrable": "mathlib",
+    "Mathlib.MeasureTheory.Function.SimpleFunc": "mathlib",
+    "Mathlib.MeasureTheory.Group.FoelnerFilter": "mathlib",
+    "Mathlib.MeasureTheory.Group.Integral": "mathlib",
+    "Mathlib.MeasureTheory.Integral.Bochner.Basic": "mathlib",
+    "Mathlib.MeasureTheory.Integral.Bochner.ContinuousLinearMap": "mathlib",
+    "Mathlib.MeasureTheory.Integral.FinMeasAdditive": "mathlib",
+    "Mathlib.MeasureTheory.Integral.RieszMarkovKakutani.Real": "mathlib",
+    "Mathlib.MeasureTheory.MeasurableSpace.Constructions": "mathlib",
+    "Mathlib.MeasureTheory.Measure.AddContent": "mathlib",
+    "Mathlib.MeasureTheory.Measure.Count": "mathlib",
+    "Mathlib.MeasureTheory.OuterMeasure.AE": "mathlib",
+    "Mathlib.Order.Filter.AtTopBot.CountablyGenerated": "mathlib",
+    "Mathlib.Order.Lattice.Nat": "mathlib",
+    "Mathlib.Order.PiLex": "mathlib",
+    "Mathlib.RingTheory.Noetherian.Basic": "mathlib",
+    "Mathlib.RingTheory.PrincipalIdealDomain": "mathlib",
+    "Mathlib.RingTheory.RootsOfUnity.Basic": "mathlib",
+    "Mathlib.Tactic.FieldSimp": "mathlib",
+    "Mathlib.Tactic.FinCases": "mathlib",
+    "Mathlib.Tactic.Group": "mathlib",
+    "Mathlib.Tactic.Linarith": "mathlib",
+    "Mathlib.Tactic.NormNum": "mathlib",
+    "Mathlib.Tactic.Ring": "mathlib",
+    "Mathlib.Topology.Algebra.ContinuousMonoidHom": "mathlib",
+    "Mathlib.Topology.Algebra.Group.ContinuousInv": "mathlib",
+    "Mathlib.Topology.Algebra.Group.Quotient": "mathlib",
+    "Mathlib.Topology.Algebra.Group.Units": "mathlib",
+    "Mathlib.Topology.Algebra.GroupWithZero": "mathlib",
+    "Mathlib.Topology.Algebra.InfiniteSum.Real": "mathlib",
+    "Mathlib.Topology.Algebra.IsUniformGroup.Defs": "mathlib",
+    "Mathlib.Topology.Algebra.Module.Spaces.WeakDual": "mathlib",
+    "Mathlib.Topology.Compactness.Compact": "mathlib",
+    "Mathlib.Topology.Constructions": "mathlib",
+    "Mathlib.Topology.ContinuousMap.Bounded.Normed": "mathlib",
+    "Mathlib.Topology.ContinuousMap.Compact": "mathlib",
+    "Mathlib.Topology.ContinuousMap.ContinuousSqrt": "mathlib",
+    "Mathlib.Topology.ContinuousMap.Ordered": "mathlib",
+    "Mathlib.Topology.Instances.AddCircle.Real": "mathlib",
+    "Mathlib.Topology.LocallyConstant.Basic": "mathlib",
+    "Mathlib.Topology.MetricSpace.Cover": "mathlib",
+    "Mathlib.Topology.MetricSpace.GromovProduct": "mathlib",
+    "Mathlib.Topology.MetricSpace.PiNat": "mathlib",
+    "Mathlib.Topology.MetricSpace.Ultra.Basic": "mathlib",
+    "Mathlib.Topology.Order.MonotoneContinuity": "mathlib",
+    "Mathlib.Topology.UniformSpace.HeineCantor": "mathlib",
+    "Mathlib.Topology.UnitInterval": "mathlib"
+  },
+  "certificateManifestSHA256": "01bf273c2bf8e81a55d07e84de8fe1c38d72fc0dfd5a732faf017e8e17d808f4",
+  "directDependency": "mathlib",
+  "lean": "leanprover/lean4:v4.36.0",
+  "lockedDependencies": {
+    "Cli": {
+      "revision": "50810f72af7618bee62fe9800dc26e806c188703",
+      "url": "https://github.com/leanprover/lean4-cli"
+    },
+    "LeanSearchClient": {
+      "revision": "4fb58e749ef3fc0395fe274f6cab70c2ea85f1c9",
+      "url": "https://github.com/leanprover-community/LeanSearchClient"
+    },
+    "Qq": {
+      "revision": "ff055a2fcc835935e0ae607339b455a5f5896b4b",
+      "url": "https://github.com/leanprover-community/quote4"
+    },
+    "aesop": {
+      "revision": "66ff77cf0c4c898799e4b94d14db55f7a02d0c5a",
+      "url": "https://github.com/leanprover-community/aesop"
+    },
+    "batteries": {
+      "revision": "b4b25a3886a16daacaf6615c2eea7170a6e8f458",
+      "url": "https://github.com/leanprover-community/batteries"
+    },
+    "importGraph": {
+      "revision": "8370c640afcd1cc3fb1cb9bf1560cc66eafee5e0",
+      "url": "https://github.com/leanprover-community/import-graph"
+    },
+    "mathlib": {
+      "revision": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+      "url": "https://github.com/leanprover-community/mathlib4"
+    },
+    "plausible": {
+      "revision": "054b228ce0ac61d767c6e71ba73a24728f191b72",
+      "url": "https://github.com/leanprover-community/plausible"
+    },
+    "proofwidgets": {
+      "revision": "2f0f3520daeac2d9310ff25b7a877a0e5cdaa203",
+      "url": "https://github.com/leanprover-community/ProofWidgets4"
+    }
+  },
+  "modules": [
+    {
+      "bundled": true,
+      "bytes": 11140,
+      "imports": [
+        "Nonautomaticity"
+      ],
+      "module": "A10Audit",
+      "package": "Nonautomaticity",
+      "path": "A10Audit.lean",
+      "reason": "certificate audit",
+      "revision": null,
+      "role": "audit",
+      "sha256": "cf0055570882a241637f652a120fb60173bdd24c8d8b43af656449515e8cecca"
+    },
+    {
+      "bundled": true,
+      "bytes": 5125,
+      "imports": [
+        "SubdivisionStages"
+      ],
+      "module": "A2Audit",
+      "package": "Nonautomaticity",
+      "path": "A2Audit.lean",
+      "reason": "certificate audit",
+      "revision": null,
+      "role": "audit",
+      "sha256": "667dff23123960b3d5b10701eb588b64479cafd456f654af9cca2b20192b2509"
+    },
+    {
+      "bundled": true,
+      "bytes": 4283,
+      "imports": [
+        "FixerDerivative"
+      ],
+      "module": "A3Audit",
+      "package": "Nonautomaticity",
+      "path": "A3Audit.lean",
+      "reason": "certificate audit",
+      "revision": null,
+      "role": "audit",
+      "sha256": "36816f20cfee9a74ed8c9fa548ec9b6a20521431e512de0ef86885e1cf1f3c27"
+    },
+    {
+      "bundled": true,
+      "bytes": 2909,
+      "imports": [
+        "EscapeDynamics"
+      ],
+      "module": "A4Audit",
+      "package": "Nonautomaticity",
+      "path": "A4Audit.lean",
+      "reason": "certificate audit",
+      "revision": null,
+      "role": "audit",
+      "sha256": "92462871860de15688a8fab4bd6a89d2ff3d00ab759b2c667bda2f5535f1d40d"
+    },
+    {
+      "bundled": true,
+      "bytes": 3899,
+      "imports": [
+        "SimultaneousRecurrence"
+      ],
+      "module": "A5Audit",
+      "package": "Nonautomaticity",
+      "path": "A5Audit.lean",
+      "reason": "certificate audit",
+      "revision": null,
+      "role": "audit",
+      "sha256": "bfd41c42c411dbd392a593496d33290b11fcfd5ea48d8a0b2f8546dc729d4091"
+    },
+    {
+      "bundled": true,
+      "bytes": 2039,
+      "imports": [
+        "RecurrentInputs"
+      ],
+      "module": "A6Audit",
+      "package": "Nonautomaticity",
+      "path": "A6Audit.lean",
+      "reason": "certificate audit",
+      "revision": null,
+      "role": "audit",
+      "sha256": "fe9b7a50853d027559d672d49ebd3156d229352e5b74822a6ca1938594a383e1"
+    },
+    {
+      "bundled": true,
+      "bytes": 2479,
+      "imports": [
+        "GapRestrictions"
+      ],
+      "module": "A7Audit",
+      "package": "Nonautomaticity",
+      "path": "A7Audit.lean",
+      "reason": "certificate audit",
+      "revision": null,
+      "role": "audit",
+      "sha256": "f708c3d6f78f9da6a46f75c034bbe743844706b9c5e1a8a4b3a564331d3b6672"
+    },
+    {
+      "bundled": true,
+      "bytes": 2084,
+      "imports": [
+        "FixerDerivative",
+        "SimultaneousRecurrence",
+        "FinitePrefixRange"
+      ],
+      "module": "A8Audit",
+      "package": "Nonautomaticity",
+      "path": "A8Audit.lean",
+      "reason": "certificate audit",
+      "revision": null,
+      "role": "audit",
+      "sha256": "60a490d691afc4ecc17940ff6bd74f89b301f631ed86097c3172e1a8654790ad"
+    },
+    {
+      "bundled": true,
+      "bytes": 3795,
+      "imports": [
+        "FixerDerivative",
+        "ObstructionF"
+      ],
+      "module": "A9Audit",
+      "package": "Nonautomaticity",
+      "path": "A9Audit.lean",
+      "reason": "certificate audit",
+      "revision": null,
+      "role": "audit",
+      "sha256": "0a66ddc2d788f45f187908cbeac54708f7e040917d01060bb7dad8d7455321d3"
+    },
+    {
+      "bundled": true,
+      "bytes": 4439,
+      "imports": [
+        "FixerTower",
+        "TauCeti.GroupTheory.Amenable.Abelian",
+        "TauCeti.GroupTheory.Amenable.Extension",
+        "TauCeti.GroupTheory.Amenable.DirectedUnion"
+      ],
+      "module": "AmenableFixers",
+      "package": "Nonautomaticity",
+      "path": "AmenableFixers.lean",
+      "reason": "RayMatching",
+      "revision": null,
+      "role": "proof",
+      "sha256": "9d1dbb9df63a8ab9c4a5582e6a6debc34bde9e8fa4db50a29160cfbc5d4318ca"
+    },
+    {
+      "bundled": true,
+      "bytes": 3647,
+      "imports": [
+        "Endmarkers"
+      ],
+      "module": "AsyncMachines",
+      "package": "Nonautomaticity",
+      "path": "AsyncMachines.lean",
+      "reason": "TextbookAutomaticity",
+      "revision": null,
+      "role": "proof",
+      "sha256": "07302d63350547a36cb2d446e95f8c706d8601e8859118d8112c7db007dc512f"
+    },
+    {
+      "bundled": true,
+      "bytes": 569,
+      "imports": [
+        "Proposition",
+        "Departure",
+        "Trim"
+      ],
+      "module": "Audit",
+      "package": "Nonautomaticity",
+      "path": "Audit.lean",
+      "reason": "certificate audit",
+      "revision": null,
+      "role": "audit",
+      "sha256": "6d1baa8fd5a55b93c8f51e657816a3e44f6c57296fe08293c02f798a6e21a5e9"
+    },
+    {
+      "bundled": true,
+      "bytes": 1282,
+      "imports": [
+        "LexSelector",
+        "MultiplierCoding",
+        "MultiplierBounds"
+      ],
+      "module": "AutomaticBridge",
+      "package": "Nonautomaticity",
+      "path": "AutomaticBridge.lean",
+      "reason": "Nonautomaticity",
+      "revision": null,
+      "role": "proof",
+      "sha256": "21a693001b1ed52fad0dacf1caa73d12977c9deab316796e1028a50a6c2821c8"
+    },
+    {
+      "bundled": true,
+      "bytes": 2774,
+      "imports": [
+        "ReversePaths"
+      ],
+      "module": "Avoidance",
+      "package": "Nonautomaticity",
+      "path": "Avoidance.lean",
+      "reason": "PathSpace",
+      "revision": null,
+      "role": "proof",
+      "sha256": "994eb759167041edef503d3f2b86f61e77e287418735dfc39473d4f2de63c734"
+    },
+    {
+      "bundled": true,
+      "bytes": 3733,
+      "imports": [
+        "WordBalls",
+        "Pumping"
+      ],
+      "module": "BlockCuts",
+      "package": "Nonautomaticity",
+      "path": "BlockCuts.lean",
+      "reason": "Divergence",
+      "revision": null,
+      "role": "proof",
+      "sha256": "56cf5b84a8860dd47eb8a9b2374ac26d1b75f55a6f04e0a3490190c89c5c863f"
+    },
+    {
+      "bundled": true,
+      "bytes": 1797,
+      "imports": [
+        "LineWords"
+      ],
+      "module": "Bounds",
+      "package": "Nonautomaticity",
+      "path": "Bounds.lean",
+      "reason": "GeometricPumping",
+      "revision": null,
+      "role": "proof",
+      "sha256": "e734aea1be018d661b28d16d11dc743ffaa4fcb5cb40d3ff139bf47893150b07"
+    },
+    {
+      "bundled": true,
+      "bytes": 4207,
+      "imports": [
+        "Separated"
+      ],
+      "module": "Box",
+      "package": "Nonautomaticity",
+      "path": "Box.lean",
+      "reason": "LineSpace",
+      "revision": null,
+      "role": "proof",
+      "sha256": "cc52cf6b6b4d3527263526e2993fdc90835a3f25b93027ce29d44647acaf29c5"
+    },
+    {
+      "bundled": true,
+      "bytes": 11431,
+      "imports": [
+        "UnitGaps"
+      ],
+      "module": "CellSubdivision",
+      "package": "Nonautomaticity",
+      "path": "CellSubdivision.lean",
+      "reason": "SubdivisionStages",
+      "revision": null,
+      "role": "proof",
+      "sha256": "17485572e837e37b42031bd8dc4f92686f7fc6c7c8ab1d4824771958d9ecfcbb"
+    },
+    {
+      "bundled": true,
+      "bytes": 5263,
+      "imports": [
+        "LineSpace"
+      ],
+      "module": "Cocycle",
+      "package": "Nonautomaticity",
+      "path": "Cocycle.lean",
+      "reason": "UnitGaps",
+      "revision": null,
+      "role": "proof",
+      "sha256": "579291011035ec8479c97e464d7b82d23299192fbc71ec91440e0890d0337fc6"
+    },
+    {
+      "bundled": true,
+      "bytes": 1009,
+      "imports": [
+        "Cocycle"
+      ],
+      "module": "CocycleAudit",
+      "package": "Nonautomaticity",
+      "path": "CocycleAudit.lean",
+      "reason": "certificate audit",
+      "revision": null,
+      "role": "audit",
+      "sha256": "fcc1f19e1676af3c6fd0c4906ce8a2e8494cea041d8c84ffd35427067ee76c43"
+    },
+    {
+      "bundled": true,
+      "bytes": 3870,
+      "imports": [
+        "Mathlib.Topology.Compactness.Compact",
+        "Mathlib.Data.Finset.Image",
+        "Mathlib.Algebra.Group.Defs"
+      ],
+      "module": "CompactPaths",
+      "package": "Nonautomaticity",
+      "path": "CompactPaths.lean",
+      "reason": "PathSpace",
+      "revision": null,
+      "role": "proof",
+      "sha256": "31dadc41260c3f2b7211f7de51d43d67ef80dfc0d330d5e6ddca96d7c90beb6d"
+    },
+    {
+      "bundled": true,
+      "bytes": 4693,
+      "imports": [
+        "GeometricPumping",
+        "Divergence"
+      ],
+      "module": "Comparison",
+      "package": "Nonautomaticity",
+      "path": "Comparison.lean",
+      "reason": "LineAvoidance",
+      "revision": null,
+      "role": "proof",
+      "sha256": "a951c778f0bb7efec1004a3c1141667292a346113151b9a40a4488617e08c4eb"
+    },
+    {
+      "bundled": true,
+      "bytes": 1415,
+      "imports": [
+        "WordBalls",
+        "Mathlib.Data.Nat.Dist"
+      ],
+      "module": "Departure",
+      "package": "Nonautomaticity",
+      "path": "Departure.lean",
+      "reason": "Audit",
+      "revision": null,
+      "role": "audit",
+      "sha256": "72e4a20f4bae15c6e8ca7789b8c5ba10a7597116043f3ec09c63b480ec4d41e6"
+    },
+    {
+      "bundled": true,
+      "bytes": 3705,
+      "imports": [
+        "PumpGeometry"
+      ],
+      "module": "DepthPump",
+      "package": "Nonautomaticity",
+      "path": "DepthPump.lean",
+      "reason": "GeometricPumping",
+      "revision": null,
+      "role": "proof",
+      "sha256": "28a8d19be97a6cbffc0b140b1886b54b41b68647d67afb48e0c4af0d8a6a7641"
+    },
+    {
+      "bundled": true,
+      "bytes": 3082,
+      "imports": [
+        "RecurrentInputs"
+      ],
+      "module": "DepthReturns",
+      "package": "Nonautomaticity",
+      "path": "DepthReturns.lean",
+      "reason": "RecurrentGaps",
+      "revision": null,
+      "role": "proof",
+      "sha256": "24965e9d93fdda98e2cf52ea741b34a846f4902af523e888204f6fc531b9010c"
+    },
+    {
+      "bundled": true,
+      "bytes": 3716,
+      "imports": [
+        "PumpGeometry",
+        "BlockCuts"
+      ],
+      "module": "Divergence",
+      "package": "Nonautomaticity",
+      "path": "Divergence.lean",
+      "reason": "Comparison",
+      "revision": null,
+      "role": "proof",
+      "sha256": "6f11b5b3cf2dea8f87547efcf2652b8b600ce90a5c1a38744433d30eebc0351d"
+    },
+    {
+      "bundled": true,
+      "bytes": 2557,
+      "imports": [
+        "TwoTapes"
+      ],
+      "module": "Endmarkers",
+      "package": "Nonautomaticity",
+      "path": "Endmarkers.lean",
+      "reason": "AsyncMachines",
+      "revision": null,
+      "role": "proof",
+      "sha256": "129854e34329831c933f921576781b542fba74d3d0ab5838f828e9e29ff69d0d"
+    },
+    {
+      "bundled": true,
+      "bytes": 5326,
+      "imports": [
+        "RayMatching"
+      ],
+      "module": "EscapeDynamics",
+      "package": "Nonautomaticity",
+      "path": "EscapeDynamics.lean",
+      "reason": "FiniteTrajectories",
+      "revision": null,
+      "role": "proof",
+      "sha256": "5b97e2987da8e9ec310fc852528b4942402de22d7148fa04bf32104b37a6ce78"
+    },
+    {
+      "bundled": true,
+      "bytes": 2409,
+      "imports": [
+        "PathMeasure"
+      ],
+      "module": "EscapeEvents",
+      "package": "Nonautomaticity",
+      "path": "EscapeEvents.lean",
+      "reason": "EscapeNull",
+      "revision": null,
+      "role": "proof",
+      "sha256": "b8a9f1ddfe2364a1445ebf2718204dd1f9e0fd48c1f0eb17243ed75cb75a6889"
+    },
+    {
+      "bundled": true,
+      "bytes": 2719,
+      "imports": [
+        "EscapeEvents"
+      ],
+      "module": "EscapeNull",
+      "package": "Nonautomaticity",
+      "path": "EscapeNull.lean",
+      "reason": "SimultaneousRecurrence",
+      "revision": null,
+      "role": "proof",
+      "sha256": "5181730c7cf3b35acf03aa8a344a0151a32c225d52ae935053998a2c0e826cd5"
+    },
+    {
+      "bundled": true,
+      "bytes": 4122,
+      "imports": [
+        "Mathlib.Data.Finset.Max",
+        "Mathlib.Data.Fintype.Pigeonhole",
+        "Mathlib.Data.Fintype.Prod",
+        "Mathlib.Data.Finset.Range"
+      ],
+      "module": "Excursions",
+      "package": "Nonautomaticity",
+      "path": "Excursions.lean",
+      "reason": "Pumping",
+      "revision": null,
+      "role": "proof",
+      "sha256": "08b0c037755ee3bd9a0fb912ab2d4fff35345d4f476e41764e3baf478bc5335f"
+    },
+    {
+      "bundled": true,
+      "bytes": 128,
+      "imports": [
+        "FReal.Model",
+        "FReal.Bump"
+      ],
+      "module": "FReal",
+      "package": "FReal",
+      "path": "FReal.lean",
+      "reason": "LineWords",
+      "revision": null,
+      "role": "proof",
+      "sha256": "b5591b996dcb4afacf0b031746e99705e858803b13316f5a0364f9ee7dedfee3"
+    },
+    {
+      "bundled": true,
+      "bytes": 5927,
+      "imports": [
+        "FReal.Coordinates",
+        "FReal.Binary"
+      ],
+      "module": "FReal.Action",
+      "package": "FReal",
+      "path": "FReal/Action.lean",
+      "reason": "FReal.Generators",
+      "revision": null,
+      "role": "proof",
+      "sha256": "09d4c6b2b704438f582ea66588276d99cb9ff8623438cb29d5fb03f68cfe048c"
+    },
+    {
+      "bundled": true,
+      "bytes": 3396,
+      "imports": [
+        "FReal.Cells"
+      ],
+      "module": "FReal.Affine",
+      "package": "FReal",
+      "path": "FReal/Affine.lean",
+      "reason": "FReal.Generators",
+      "revision": null,
+      "role": "proof",
+      "sha256": "28d89de5e5f1b4f2cefe2a3bafb324aff0a4ab7c82553d7870dacf17f2f08bb0"
+    },
+    {
+      "bundled": true,
+      "bytes": 5177,
+      "imports": [
+        "PaperLib.GroupTheory.Thompson.ArityNormalForm",
+        "PaperLib.GroupTheory.Thompson.ArityPiecewiseLinear",
+        "Mathlib.Tactic.Linarith",
+        "Mathlib.Tactic.NormNum"
+      ],
+      "module": "FReal.Binary",
+      "package": "FReal",
+      "path": "FReal/Binary.lean",
+      "reason": "FReal.Action",
+      "revision": null,
+      "role": "proof",
+      "sha256": "48a6e144959cdee26e35757d379163df23973c67a95dfce6bf0f0b6ce6b49dc1"
+    },
+    {
+      "bundled": true,
+      "bytes": 6390,
+      "imports": [
+        "FReal.Generators",
+        "FReal.Support"
+      ],
+      "module": "FReal.Breaks",
+      "package": "FReal",
+      "path": "FReal/Breaks.lean",
+      "reason": "FReal.Model",
+      "revision": null,
+      "role": "proof",
+      "sha256": "7ebcd077e11de13d2a6aa93f88f023502f722cf1b038e5c652955220b7fe64a7"
+    },
+    {
+      "bundled": true,
+      "bytes": 6910,
+      "imports": [
+        "FReal.Slopes",
+        "FReal.Support"
+      ],
+      "module": "FReal.Bump",
+      "package": "FReal",
+      "path": "FReal/Bump.lean",
+      "reason": "FReal",
+      "revision": null,
+      "role": "proof",
+      "sha256": "fb6e16168d720e11d369617dd1798d154b1874aa5f567361bc21fb6f7f4a0808"
+    },
+    {
+      "bundled": true,
+      "bytes": 4131,
+      "imports": [
+        "FReal.Dyadic"
+      ],
+      "module": "FReal.Cells",
+      "package": "FReal",
+      "path": "FReal/Cells.lean",
+      "reason": "FReal.Affine",
+      "revision": null,
+      "role": "proof",
+      "sha256": "be0b5f81ceb1260b9ab60f95d3125e118b9125f8dc2d4475f0766fc403e8bf32"
+    },
+    {
+      "bundled": true,
+      "bytes": 9657,
+      "imports": [
+        "Mathlib.Analysis.SpecificLimits.Basic",
+        "Mathlib.Topology.Order.MonotoneContinuity",
+        "Mathlib.Tactic.Linarith",
+        "Mathlib.Tactic.Ring",
+        "Mathlib.Tactic.NormNum"
+      ],
+      "module": "FReal.Coordinates",
+      "package": "FReal",
+      "path": "FReal/Coordinates.lean",
+      "reason": "FReal.Action",
+      "revision": null,
+      "role": "proof",
+      "sha256": "7d9887cdc70e55ae173a68bbf338b96a30ce9210a6282e697dd9d11f4c4668c7"
+    },
+    {
+      "bundled": true,
+      "bytes": 4200,
+      "imports": [
+        "Mathlib.Analysis.SpecificLimits.Basic",
+        "Mathlib.Tactic.Linarith",
+        "Mathlib.Tactic.NormNum",
+        "Mathlib.Tactic.Ring",
+        "Mathlib.Tactic.FieldSimp"
+      ],
+      "module": "FReal.Dyadic",
+      "package": "FReal",
+      "path": "FReal/Dyadic.lean",
+      "reason": "FReal.Cells",
+      "revision": null,
+      "role": "proof",
+      "sha256": "487fff35ba206c7dde8fd7f7b2f94f5702d88bc529265d01c40dfe8c8469d98e"
+    },
+    {
+      "bundled": true,
+      "bytes": 6479,
+      "imports": [
+        "FReal.Action",
+        "FReal.Affine"
+      ],
+      "module": "FReal.Generators",
+      "package": "FReal",
+      "path": "FReal/Generators.lean",
+      "reason": "FReal.Breaks",
+      "revision": null,
+      "role": "proof",
+      "sha256": "a50d57b115dc6862f632f381cb205998e1443fe0f203c02edb27eeedd8cf9367"
+    },
+    {
+      "bundled": true,
+      "bytes": 3963,
+      "imports": [
+        "FReal.Breaks",
+        "FReal.Slopes"
+      ],
+      "module": "FReal.Model",
+      "package": "FReal",
+      "path": "FReal/Model.lean",
+      "reason": "FReal",
+      "revision": null,
+      "role": "proof",
+      "sha256": "d11a5dbff8a4cc0a0d88b4c34d21ca746dd2e8c430097c5735996788b33034e8"
+    },
+    {
+      "bundled": true,
+      "bytes": 3882,
+      "imports": [
+        "FReal.Generators"
+      ],
+      "module": "FReal.Slopes",
+      "package": "FReal",
+      "path": "FReal/Slopes.lean",
+      "reason": "FReal.Model",
+      "revision": null,
+      "role": "proof",
+      "sha256": "78a06ac827cfc23e301a8954a992c8b899911cd4b6eb27e4b6fa11599325f818"
+    },
+    {
+      "bundled": true,
+      "bytes": 3266,
+      "imports": [
+        "FReal.Action"
+      ],
+      "module": "FReal.Support",
+      "package": "FReal",
+      "path": "FReal/Support.lean",
+      "reason": "FReal.Breaks",
+      "revision": null,
+      "role": "proof",
+      "sha256": "39ce44ac7fcf1aba61234610d179bf6188888029f120538aa1360213d3f40d21"
+    },
+    {
+      "bundled": true,
+      "bytes": 6097,
+      "imports": [
+        "TwoTapes"
+      ],
+      "module": "FiniteNames",
+      "package": "Nonautomaticity",
+      "path": "FiniteNames.lean",
+      "reason": "LexSelector",
+      "revision": null,
+      "role": "proof",
+      "sha256": "1e3de5afc67fef14107b4fbeb88c11d5d8053b0d5590c0cc03a01be6a8490129"
+    },
+    {
+      "bundled": true,
+      "bytes": 2403,
+      "imports": [
+        "TranslationBarriers"
+      ],
+      "module": "FinitePrefixRange",
+      "package": "Nonautomaticity",
+      "path": "FinitePrefixRange.lean",
+      "reason": "Obstruction",
+      "revision": null,
+      "role": "proof",
+      "sha256": "01ce65aaf2523e87a45ca78e7efaddd0f21795836a2a1ee2648d619d9fc6689e"
+    },
+    {
+      "bundled": true,
+      "bytes": 3394,
+      "imports": [
+        "EscapeDynamics"
+      ],
+      "module": "FiniteTrajectories",
+      "package": "Nonautomaticity",
+      "path": "FiniteTrajectories.lean",
+      "reason": "PathMeasure",
+      "revision": null,
+      "role": "proof",
+      "sha256": "c4c71e18b1dd25d454a0fbf02f9046ca7d4ae1e70529c0e2b4a331b5130e699e"
+    },
+    {
+      "bundled": true,
+      "bytes": 1837,
+      "imports": [
+        "AmenableFixers",
+        "Mathlib.Analysis.Calculus.Deriv.Add",
+        "Mathlib.Analysis.Calculus.Deriv.Mul",
+        "Mathlib.Analysis.Calculus.TangentCone.Real"
+      ],
+      "module": "FixerDerivative",
+      "package": "Nonautomaticity",
+      "path": "FixerDerivative.lean",
+      "reason": "A3Audit",
+      "revision": null,
+      "role": "audit",
+      "sha256": "825290b0336e372e0dfddac5f0879e87a215ff05baf151025de8cef28e24c652"
+    },
+    {
+      "bundled": true,
+      "bytes": 5994,
+      "imports": [
+        "SubdivisionStages",
+        "Mathlib.GroupTheory.Subgroup.Centralizer",
+        "Mathlib.GroupTheory.QuotientGroup.Basic",
+        "Mathlib.GroupTheory.Solvable",
+        "Mathlib.GroupTheory.Finiteness"
+      ],
+      "module": "FixerTower",
+      "package": "Nonautomaticity",
+      "path": "FixerTower.lean",
+      "reason": "AmenableFixers",
+      "revision": null,
+      "role": "proof",
+      "sha256": "c57a55983cd51dac9d6b590894eb8dac54407ccd9314415b6a501fba86004488"
+    },
+    {
+      "bundled": true,
+      "bytes": 2360,
+      "imports": [
+        "RecurrentGaps"
+      ],
+      "module": "GapRestrictions",
+      "package": "Nonautomaticity",
+      "path": "GapRestrictions.lean",
+      "reason": "IntervalRestrictions",
+      "revision": null,
+      "role": "proof",
+      "sha256": "ad77fcd67bc3b36822552f4fb43cc5ebee60588852cf95f77bd73453b19023b6"
+    },
+    {
+      "bundled": true,
+      "bytes": 2491,
+      "imports": [
+        "DepthPump",
+        "PositionPump",
+        "Bounds"
+      ],
+      "module": "GeometricPumping",
+      "package": "Nonautomaticity",
+      "path": "GeometricPumping.lean",
+      "reason": "Comparison",
+      "revision": null,
+      "role": "proof",
+      "sha256": "3f34b5a5f7815e153b94e18171e9ef5665cc46e33797ec3e48b822c8a581caff"
+    },
+    {
+      "bundled": true,
+      "bytes": 870,
+      "imports": [
+        "LineSpace"
+      ],
+      "module": "GeometryAudit",
+      "package": "Nonautomaticity",
+      "path": "GeometryAudit.lean",
+      "reason": "certificate audit",
+      "revision": null,
+      "role": "audit",
+      "sha256": "86a975fe891e3bfcb0962d50b2ecdd5be2b568fda3520af75d6bac41e2e13b11"
+    },
+    {
+      "bundled": true,
+      "bytes": 2335,
+      "imports": [
+        "BlockCuts",
+        "Mathlib.Data.Fintype.Pi",
+        "Mathlib.Data.Fintype.Sigma",
+        "Mathlib.Data.Fintype.BigOperators",
+        "Mathlib.Algebra.BigOperators.Group.Finset.Basic",
+        "Mathlib.Algebra.Order.Ring.Nat"
+      ],
+      "module": "GridCounting",
+      "package": "Nonautomaticity",
+      "path": "GridCounting.lean",
+      "reason": "LineSpace",
+      "revision": null,
+      "role": "proof",
+      "sha256": "4fdc1167769cf533233fbf570cd5078904828a272b801bcc45b1b4abc80462f0"
+    },
+    {
+      "bundled": true,
+      "bytes": 2391,
+      "imports": [
+        "GapRestrictions"
+      ],
+      "module": "IntervalRestrictions",
+      "package": "Nonautomaticity",
+      "path": "IntervalRestrictions.lean",
+      "reason": "TranslationBarriers",
+      "revision": null,
+      "role": "proof",
+      "sha256": "e215544755a82848a197b3ecd41751a83f1a5c65cf40a140b48f55953358c1c7"
+    },
+    {
+      "bundled": true,
+      "bytes": 42,
+      "imports": [],
+      "module": "LeanSmoke",
+      "package": "Nonautomaticity",
+      "path": "LeanSmoke.lean",
+      "reason": "smoke test",
+      "revision": null,
+      "role": "supplementary",
+      "sha256": "97997df8e06c5bd8c84753be00bcfd8094083a1e3ca8914acc4d91e578703220"
+    },
+    {
+      "bundled": true,
+      "bytes": 5499,
+      "imports": [
+        "FiniteNames"
+      ],
+      "module": "LexSelector",
+      "package": "Nonautomaticity",
+      "path": "LexSelector.lean",
+      "reason": "AutomaticBridge",
+      "revision": null,
+      "role": "proof",
+      "sha256": "bde5051d129958e02b8b150f2a5b04a4f67f7b64ad8a1719eb4fd36d4118f974"
+    },
+    {
+      "bundled": true,
+      "bytes": 3479,
+      "imports": [
+        "Comparison"
+      ],
+      "module": "LineAvoidance",
+      "package": "Nonautomaticity",
+      "path": "LineAvoidance.lean",
+      "reason": "LineSpace",
+      "revision": null,
+      "role": "proof",
+      "sha256": "8da51aa5109e8cb03fdd392271c3a317b46268c27308ab87fe7af73917070a8d"
+    },
+    {
+      "bundled": true,
+      "bytes": 2387,
+      "imports": [
+        "LineAvoidance",
+        "GridCounting",
+        "Box"
+      ],
+      "module": "LineSpace",
+      "package": "Nonautomaticity",
+      "path": "LineSpace.lean",
+      "reason": "Cocycle",
+      "revision": null,
+      "role": "proof",
+      "sha256": "4534f053024ecb54d082203906d7dd9ecaf8e157d2a7ae161b3ba3d5dbd6b3cd"
+    },
+    {
+      "bundled": true,
+      "bytes": 4089,
+      "imports": [
+        "FReal",
+        "Proposition",
+        "Trim"
+      ],
+      "module": "LineWords",
+      "package": "Nonautomaticity",
+      "path": "LineWords.lean",
+      "reason": "Tiles",
+      "revision": null,
+      "role": "proof",
+      "sha256": "1ab1b8fb66392e4d367a9427338a274cd18f47d03f2e31408d16bb47f56fafb6"
+    },
+    {
+      "bundled": true,
+      "bytes": 4520,
+      "imports": [
+        "TwoTapes",
+        "BlockCuts"
+      ],
+      "module": "MultiplierBounds",
+      "package": "Nonautomaticity",
+      "path": "MultiplierBounds.lean",
+      "reason": "AutomaticBridge",
+      "revision": null,
+      "role": "proof",
+      "sha256": "3d0d5da55d817782b2d3377299b113b804ea0f588838f4cc3a854b96bec6e9ea"
+    },
+    {
+      "bundled": true,
+      "bytes": 1430,
+      "imports": [
+        "TwoTapes"
+      ],
+      "module": "MultiplierCoding",
+      "package": "Nonautomaticity",
+      "path": "MultiplierCoding.lean",
+      "reason": "AutomaticBridge",
+      "revision": null,
+      "role": "proof",
+      "sha256": "c73bd4f6789639b32a4300df52ae31c7a53ee5ecbf654181654488a5f8a913c6"
+    },
+    {
+      "bundled": true,
+      "bytes": 2407,
+      "imports": [
+        "ObstructionF",
+        "AutomaticBridge",
+        "TextbookAutomaticity",
+        "SyncMachines"
+      ],
+      "module": "Nonautomaticity",
+      "package": "Nonautomaticity",
+      "path": "Nonautomaticity.lean",
+      "reason": "proof root",
+      "revision": null,
+      "role": "proof",
+      "sha256": "435ba3d5f44f6f8a9214582126fdabf9bdca0e09302338e311998985edc28404"
+    },
+    {
+      "bundled": true,
+      "bytes": 3370,
+      "imports": [
+        "SimultaneousRecurrence",
+        "FinitePrefixRange"
+      ],
+      "module": "Obstruction",
+      "package": "Nonautomaticity",
+      "path": "Obstruction.lean",
+      "reason": "ObstructionF",
+      "revision": null,
+      "role": "proof",
+      "sha256": "ae8cec01d888f1d440f75cbfd33f9d8c0f1f24ce8d4923299d7ed07ec6262a52"
+    },
+    {
+      "bundled": true,
+      "bytes": 3948,
+      "imports": [
+        "Obstruction"
+      ],
+      "module": "ObstructionF",
+      "package": "Nonautomaticity",
+      "path": "ObstructionF.lean",
+      "reason": "Nonautomaticity",
+      "revision": null,
+      "role": "proof",
+      "sha256": "d51acda01cb61c3cf222cd3e39d00e50bb2bc2610fd6114cb651600cb68a1bdb"
+    },
+    {
+      "bundled": true,
+      "bytes": 37553,
+      "imports": [
+        "Mathlib.Algebra.Group.Nat.Even",
+        "Mathlib.Algebra.Group.Submonoid.Basic",
+        "Mathlib.Order.Lattice.Nat"
+      ],
+      "module": "PaperLib.Algebra.Divisibility.Defs",
+      "package": "FormalPapers",
+      "path": "PaperLib/Algebra/Divisibility/Defs.lean",
+      "reason": "PaperLib.GroupTheory.GeometricGroupTheory.WordMetric",
+      "revision": "4573418837ba257bb7b870b5536c64527b803642",
+      "role": "proof",
+      "sha256": "d833d7806508b7fe836d51782ef0007bcdbe560e466f9a2b54408a7e0b147c13"
+    },
+    {
+      "bundled": true,
+      "bytes": 38919,
+      "imports": [
+        "Mathlib.Algebra.BigOperators.Fin",
+        "Mathlib.Data.Tree.Basic",
+        "Mathlib.Tactic.FinCases"
+      ],
+      "module": "PaperLib.Combinatorics.Enumerative.BranchingTree.Basic",
+      "package": "FormalPapers",
+      "path": "PaperLib/Combinatorics/Enumerative/BranchingTree/Basic.lean",
+      "reason": "PaperLib.GroupTheory.Thompson.ArityLeaf",
+      "revision": "4573418837ba257bb7b870b5536c64527b803642",
+      "role": "proof",
+      "sha256": "5220635ca0a7a680efe416a2b15ae7267c944c904ff97a92ce14cfb029333e45"
+    },
+    {
+      "bundled": true,
+      "bytes": 15788,
+      "imports": [
+        "Mathlib.Computability.NFA",
+        "Mathlib.Computability.RegularExpressions",
+        "Mathlib.Data.Fintype.Option"
+      ],
+      "module": "PaperLib.Computability.Automata.KleeneClosure",
+      "package": "FormalPapers",
+      "path": "PaperLib/Computability/Automata/KleeneClosure.lean",
+      "reason": "RegularCoding",
+      "revision": "4573418837ba257bb7b870b5536c64527b803642",
+      "role": "proof",
+      "sha256": "ca4920a5b8a13e593fc998089dacaf5723a3c8dce2bca6099cfba0a5889ea1b6"
+    },
+    {
+      "bundled": true,
+      "bytes": 56184,
+      "imports": [
+        "TauCeti.GroupTheory.Amenable.WeakStar",
+        "TauCeti.MeasureTheory.Integral.ContinuousMap",
+        "Mathlib.MeasureTheory.Group.Integral",
+        "TauCeti.Analysis.LocallyConvex.WeakDual.Basic",
+        "TauCeti.GroupTheory.Amenable.Abelian",
+        "TauCeti.MeasureTheory.Integral.RieszMarkovKakutani.Compact"
+      ],
+      "module": "PaperLib.GroupTheory.Amenable.FixedPoint",
+      "package": "FormalPapers",
+      "path": "PaperLib/GroupTheory/Amenable/FixedPoint.lean",
+      "reason": "PathMeasure",
+      "revision": "4573418837ba257bb7b870b5536c64527b803642",
+      "role": "proof",
+      "sha256": "8ee3c20c96d1bd5dc242d0d555eb7c93107c6c7586840825ddcb12106c3ae3ef"
+    },
+    {
+      "bundled": true,
+      "bytes": 44185,
+      "imports": [
+        "PaperLib.GroupTheory.GeometricGroupTheory.WordMetric",
+        "Mathlib.Computability.DFA",
+        "Mathlib.Computability.EpsilonNFA",
+        "Mathlib.Data.List.ReduceOption"
+      ],
+      "module": "PaperLib.GroupTheory.GeometricGroupTheory.Biautomatic",
+      "package": "FormalPapers",
+      "path": "PaperLib/GroupTheory/GeometricGroupTheory/Biautomatic.lean",
+      "reason": "RegularCoding",
+      "revision": "4573418837ba257bb7b870b5536c64527b803642",
+      "role": "proof",
+      "sha256": "8dcf69287447c97e0827f5f40bae5a2755bbd34f1175e9007ee514ea00f219bf"
+    },
+    {
+      "bundled": true,
+      "bytes": 48362,
+      "imports": [
+        "PaperLib.Algebra.Divisibility.Defs",
+        "PaperLib.Topology.MetricSpace.QuasiIsometry",
+        "Mathlib.Geometry.Group.WordMetric"
+      ],
+      "module": "PaperLib.GroupTheory.GeometricGroupTheory.WordMetric",
+      "package": "FormalPapers",
+      "path": "PaperLib/GroupTheory/GeometricGroupTheory/WordMetric.lean",
+      "reason": "PaperLib.GroupTheory.Thompson.ArityNormalForm",
+      "revision": "4573418837ba257bb7b870b5536c64527b803642",
+      "role": "proof",
+      "sha256": "7b68fc9397f6e51b37f64ae786e15c1d1ae6443e9ae6e80da2b0081a999b3d22"
+    },
+    {
+      "bundled": true,
+      "bytes": 55686,
+      "imports": [
+        "PaperLib.GroupTheory.Thompson.ArityPrefixSubst",
+        "Mathlib.Analysis.SpecificLimits.Basic",
+        "Mathlib.Topology.Instances.AddCircle.Real",
+        "Mathlib.Topology.UnitInterval"
+      ],
+      "module": "PaperLib.GroupTheory.Thompson.ArityCantorCoding",
+      "package": "FormalPapers",
+      "path": "PaperLib/GroupTheory/Thompson/ArityCantorCoding.lean",
+      "reason": "PaperLib.GroupTheory.Thompson.ArityPiecewiseLinear",
+      "revision": "4573418837ba257bb7b870b5536c64527b803642",
+      "role": "proof",
+      "sha256": "a445d87c3600e2e03aa46add3e0037204f5e501e681027af27664fb4345d9394"
+    },
+    {
+      "bundled": true,
+      "bytes": 36548,
+      "imports": [
+        "PaperLib.GroupTheory.Thompson.ArityPrefixSubst",
+        "Mathlib.GroupTheory.OrderOfElement"
+      ],
+      "module": "PaperLib.GroupTheory.Thompson.ArityCircle",
+      "package": "FormalPapers",
+      "path": "PaperLib/GroupTheory/Thompson/ArityCircle.lean",
+      "reason": "PaperLib.GroupTheory.Thompson.ArityGenerators",
+      "revision": "4573418837ba257bb7b870b5536c64527b803642",
+      "role": "proof",
+      "sha256": "7ebd27c85bb7cf62931a0ae7d4669c5ceeb169e0be4d8a4efe2837d2e2bde5c2"
+    },
+    {
+      "bundled": true,
+      "bytes": 54958,
+      "imports": [
+        "PaperLib.GroupTheory.Thompson.ArityCircle",
+        "PaperLib.GroupTheory.Thompson.ArityReduction",
+        "Mathlib.Tactic.FinCases"
+      ],
+      "module": "PaperLib.GroupTheory.Thompson.ArityGenerators",
+      "package": "FormalPapers",
+      "path": "PaperLib/GroupTheory/Thompson/ArityGenerators.lean",
+      "reason": "PaperLib.GroupTheory.Thompson.ArityNormalForm",
+      "revision": "4573418837ba257bb7b870b5536c64527b803642",
+      "role": "proof",
+      "sha256": "2cf14f9922bffd9bf063ccd22ea8febb49f16c402f652352de6ab4d16c6c3e9c"
+    },
+    {
+      "bundled": true,
+      "bytes": 55929,
+      "imports": [
+        "PaperLib.Combinatorics.Enumerative.BranchingTree.Basic",
+        "PaperLib.GroupTheory.Thompson.BinaryTree",
+        "Mathlib.Data.Finset.Sort",
+        "Mathlib.Tactic.FinCases",
+        "Mathlib.Topology.LocallyConstant.Basic"
+      ],
+      "module": "PaperLib.GroupTheory.Thompson.ArityLeaf",
+      "package": "FormalPapers",
+      "path": "PaperLib/GroupTheory/Thompson/ArityLeaf.lean",
+      "reason": "PaperLib.GroupTheory.Thompson.ArityRefinement",
+      "revision": "4573418837ba257bb7b870b5536c64527b803642",
+      "role": "proof",
+      "sha256": "3a1b21fac16841940a29e304c66c5a6cc4e92be79128adf536a4872de962a45f"
+    },
+    {
+      "bundled": true,
+      "bytes": 55125,
+      "imports": [
+        "PaperLib.GroupTheory.Thompson.ArityGenerators",
+        "PaperLib.GroupTheory.GeometricGroupTheory.WordMetric",
+        "Mathlib.Tactic.FinCases",
+        "Mathlib.Algebra.Order.BigOperators.Group.Finset"
+      ],
+      "module": "PaperLib.GroupTheory.Thompson.ArityNormalForm",
+      "package": "FormalPapers",
+      "path": "PaperLib/GroupTheory/Thompson/ArityNormalForm.lean",
+      "reason": "FReal.Binary",
+      "revision": "4573418837ba257bb7b870b5536c64527b803642",
+      "role": "proof",
+      "sha256": "6580b3a756637468b33a31779dff464244d6b3694c1e76950e2bc7cb61fb2bb4"
+    },
+    {
+      "bundled": true,
+      "bytes": 51956,
+      "imports": [
+        "PaperLib.GroupTheory.Thompson.ArityCantorCoding"
+      ],
+      "module": "PaperLib.GroupTheory.Thompson.ArityPiecewiseLinear",
+      "package": "FormalPapers",
+      "path": "PaperLib/GroupTheory/Thompson/ArityPiecewiseLinear.lean",
+      "reason": "FReal.Binary",
+      "revision": "4573418837ba257bb7b870b5536c64527b803642",
+      "role": "proof",
+      "sha256": "a9040b8220dd68da71861e0b3d273151f18be0d44f850a5889228dfac7b4a974"
+    },
+    {
+      "bundled": true,
+      "bytes": 77684,
+      "imports": [
+        "PaperLib.GroupTheory.Thompson.ArityRefinement",
+        "PaperLib.GroupTheory.Thompson.PrefixSubst"
+      ],
+      "module": "PaperLib.GroupTheory.Thompson.ArityPrefixSubst",
+      "package": "FormalPapers",
+      "path": "PaperLib/GroupTheory/Thompson/ArityPrefixSubst.lean",
+      "reason": "PaperLib.GroupTheory.Thompson.ArityCircle",
+      "revision": "4573418837ba257bb7b870b5536c64527b803642",
+      "role": "proof",
+      "sha256": "91416c24ade23d0211d66c286d205642091db6d47173fdf23e8a535e580ef1d2"
+    },
+    {
+      "bundled": true,
+      "bytes": 84560,
+      "imports": [
+        "PaperLib.GroupTheory.Thompson.ArityPrefixSubst"
+      ],
+      "module": "PaperLib.GroupTheory.Thompson.ArityReduction",
+      "package": "FormalPapers",
+      "path": "PaperLib/GroupTheory/Thompson/ArityReduction.lean",
+      "reason": "PaperLib.GroupTheory.Thompson.ArityGenerators",
+      "revision": "4573418837ba257bb7b870b5536c64527b803642",
+      "role": "proof",
+      "sha256": "c1609f5bcdd3d59aaf0dff67898810ea6f04ec9dd92bb9c220c764b06b758ab3"
+    },
+    {
+      "bundled": true,
+      "bytes": 46801,
+      "imports": [
+        "PaperLib.GroupTheory.Thompson.ArityLeaf"
+      ],
+      "module": "PaperLib.GroupTheory.Thompson.ArityRefinement",
+      "package": "FormalPapers",
+      "path": "PaperLib/GroupTheory/Thompson/ArityRefinement.lean",
+      "reason": "PaperLib.GroupTheory.Thompson.ArityPrefixSubst",
+      "revision": "4573418837ba257bb7b870b5536c64527b803642",
+      "role": "proof",
+      "sha256": "ca10593f07b3ff9d6ed21ad9c645dac6d393df1dcf74a98adf7af99b891b55cc"
+    },
+    {
+      "bundled": true,
+      "bytes": 59251,
+      "imports": [
+        "Mathlib.Order.PiLex",
+        "TauCeti.Topology.Instances.CantorSpace",
+        "Mathlib.Topology.LocallyConstant.Basic"
+      ],
+      "module": "PaperLib.GroupTheory.Thompson.BinaryTree",
+      "package": "FormalPapers",
+      "path": "PaperLib/GroupTheory/Thompson/BinaryTree.lean",
+      "reason": "PaperLib.GroupTheory.Thompson.ArityLeaf",
+      "revision": "4573418837ba257bb7b870b5536c64527b803642",
+      "role": "proof",
+      "sha256": "4a6a726ca57c28bb2eaa0a7e4cd42df21cb0f739fd436b819f4abe5da381a6f8"
+    },
+    {
+      "bundled": true,
+      "bytes": 76312,
+      "imports": [
+        "PaperLib.GroupTheory.Thompson.BinaryTree"
+      ],
+      "module": "PaperLib.GroupTheory.Thompson.PrefixSubst",
+      "package": "FormalPapers",
+      "path": "PaperLib/GroupTheory/Thompson/PrefixSubst.lean",
+      "reason": "PaperLib.GroupTheory.Thompson.ArityPrefixSubst",
+      "revision": "4573418837ba257bb7b870b5536c64527b803642",
+      "role": "proof",
+      "sha256": "36e10c081f6c56b8eb1f0352e06d54095506e323e65e95dd002b82d7120a283e"
+    },
+    {
+      "bundled": true,
+      "bytes": 30792,
+      "imports": [
+        "Mathlib.Analysis.Calculus.Deriv.Basic",
+        "Mathlib.Analysis.Calculus.Deriv.MeanValue"
+      ],
+      "module": "PaperLib.Topology.MetricSpace.BiLipschitz",
+      "package": "FormalPapers",
+      "path": "PaperLib/Topology/MetricSpace/BiLipschitz.lean",
+      "reason": "PaperLib.Topology.MetricSpace.QuasiIsometry",
+      "revision": "4573418837ba257bb7b870b5536c64527b803642",
+      "role": "proof",
+      "sha256": "8e037a47e8b3e9ffd29ece456ffef0ad5b1edd51d8ced6ab476c9aa9856f9bd8"
+    },
+    {
+      "bundled": true,
+      "bytes": 25661,
+      "imports": [
+        "Mathlib.Analysis.InnerProductSpace.PiL2",
+        "Mathlib.Topology.MetricSpace.GromovProduct",
+        "Mathlib.Topology.MetricSpace.Ultra.Basic"
+      ],
+      "module": "PaperLib.Topology.MetricSpace.GromovHyperbolic",
+      "package": "FormalPapers",
+      "path": "PaperLib/Topology/MetricSpace/GromovHyperbolic.lean",
+      "reason": "PaperLib.Topology.MetricSpace.QuasiIsometry",
+      "revision": "4573418837ba257bb7b870b5536c64527b803642",
+      "role": "proof",
+      "sha256": "a99706987f24564bdf62eb24f7b14fb5ccf6e67358c33167734dc5bd749a48e6"
+    },
+    {
+      "bundled": true,
+      "bytes": 27277,
+      "imports": [
+        "PaperLib.Topology.MetricSpace.BiLipschitz",
+        "PaperLib.Topology.MetricSpace.GromovHyperbolic",
+        "Mathlib.Topology.MetricSpace.Cover"
+      ],
+      "module": "PaperLib.Topology.MetricSpace.QuasiIsometry",
+      "package": "FormalPapers",
+      "path": "PaperLib/Topology/MetricSpace/QuasiIsometry.lean",
+      "reason": "PaperLib.GroupTheory.GeometricGroupTheory.WordMetric",
+      "revision": "4573418837ba257bb7b870b5536c64527b803642",
+      "role": "proof",
+      "sha256": "15108d70ed6a91a0a2cc275b40548ccbedfd13d84737b797032925e241deb0e8"
+    },
+    {
+      "bundled": true,
+      "bytes": 149,
+      "imports": [
+        "PaperLib.GroupTheory.Thompson.ArityNormalForm"
+      ],
+      "module": "PaperLibSmoke",
+      "package": "Nonautomaticity",
+      "path": "PaperLibSmoke.lean",
+      "reason": "smoke test",
+      "revision": null,
+      "role": "supplementary",
+      "sha256": "6ef5bf9f51467b80160507c86223fa749c4cd06f71df3f4a28f231604039afbc"
+    },
+    {
+      "bundled": true,
+      "bytes": 2445,
+      "imports": [
+        "FiniteTrajectories",
+        "PaperLib.GroupTheory.Amenable.FixedPoint"
+      ],
+      "module": "PathMeasure",
+      "package": "Nonautomaticity",
+      "path": "PathMeasure.lean",
+      "reason": "EscapeEvents",
+      "revision": null,
+      "role": "proof",
+      "sha256": "0f4148bc53be135168db0426d64d17d8d44396eb7c34e5b6416c21023444a286"
+    },
+    {
+      "bundled": true,
+      "bytes": 3953,
+      "imports": [
+        "Avoidance",
+        "CompactPaths"
+      ],
+      "module": "PathSpace",
+      "package": "Nonautomaticity",
+      "path": "PathSpace.lean",
+      "reason": "Proposition",
+      "revision": null,
+      "role": "proof",
+      "sha256": "70f04acffc7d6de72df8cab4f5eba9079e4ef22b46ac5c30283a7d093a9df5fd"
+    },
+    {
+      "bundled": true,
+      "bytes": 2737,
+      "imports": [
+        "RayTranslation"
+      ],
+      "module": "PositionPump",
+      "package": "Nonautomaticity",
+      "path": "PositionPump.lean",
+      "reason": "GeometricPumping",
+      "revision": null,
+      "role": "proof",
+      "sha256": "3ee811d9f8e25b60c3cb8900474bd3150b014a340b66c26afcfe30a64b10c027"
+    },
+    {
+      "bundled": true,
+      "bytes": 2674,
+      "imports": [
+        "PathSpace",
+        "WordBalls",
+        "Pumping"
+      ],
+      "module": "Proposition",
+      "package": "Nonautomaticity",
+      "path": "Proposition.lean",
+      "reason": "LineWords",
+      "revision": null,
+      "role": "proof",
+      "sha256": "cf587c6324b20d96344584ceba26e5e9fd6a3b8e536302f41d7d43e8e0c17490"
+    },
+    {
+      "bundled": true,
+      "bytes": 4643,
+      "imports": [
+        "Tiles"
+      ],
+      "module": "PumpGeometry",
+      "package": "Nonautomaticity",
+      "path": "PumpGeometry.lean",
+      "reason": "DepthPump",
+      "revision": null,
+      "role": "proof",
+      "sha256": "b33269591cb8a6e81a7041ff27a83e1f7322934e036a0418e3936c5d79c1796a"
+    },
+    {
+      "bundled": true,
+      "bytes": 3041,
+      "imports": [
+        "Words",
+        "Excursions"
+      ],
+      "module": "Pumping",
+      "package": "Nonautomaticity",
+      "path": "Pumping.lean",
+      "reason": "Proposition",
+      "revision": null,
+      "role": "proof",
+      "sha256": "bdf27fd40a974e4031c6a85a145ba74a6796efdacca2cb5b2e4b3a16e505d936"
+    },
+    {
+      "bundled": true,
+      "bytes": 3728,
+      "imports": [
+        "AmenableFixers"
+      ],
+      "module": "RayMatching",
+      "package": "Nonautomaticity",
+      "path": "RayMatching.lean",
+      "reason": "EscapeDynamics",
+      "revision": null,
+      "role": "proof",
+      "sha256": "7a9db18ecb5bc12640cbdf0cb229b803ff0d131a2a236450944daf8af6086af4"
+    },
+    {
+      "bundled": true,
+      "bytes": 5806,
+      "imports": [
+        "PumpGeometry"
+      ],
+      "module": "RayTranslation",
+      "package": "Nonautomaticity",
+      "path": "RayTranslation.lean",
+      "reason": "PositionPump",
+      "revision": null,
+      "role": "proof",
+      "sha256": "5df88acdaa5a651e40338d0d2ca15c260c631a0ef0b6e11a028f4f02302c1da3"
+    },
+    {
+      "bundled": true,
+      "bytes": 5123,
+      "imports": [
+        "DepthReturns"
+      ],
+      "module": "RecurrentGaps",
+      "package": "Nonautomaticity",
+      "path": "RecurrentGaps.lean",
+      "reason": "GapRestrictions",
+      "revision": null,
+      "role": "proof",
+      "sha256": "667144982791179321c7edeb63a027c2a0a38694720da276cf3a8865cf2b76df"
+    },
+    {
+      "bundled": true,
+      "bytes": 4308,
+      "imports": [
+        "FiniteTrajectories"
+      ],
+      "module": "RecurrentInputs",
+      "package": "Nonautomaticity",
+      "path": "RecurrentInputs.lean",
+      "reason": "DepthReturns",
+      "revision": null,
+      "role": "proof",
+      "sha256": "39f1c066d183d9182ac0db7faefed1cd3804d7695e583f32971436d9015676b6"
+    },
+    {
+      "bundled": true,
+      "bytes": 5264,
+      "imports": [
+        "Words",
+        "PaperLib.Computability.Automata.KleeneClosure",
+        "PaperLib.GroupTheory.GeometricGroupTheory.Biautomatic",
+        "Mathlib.Data.Set.Finite.List"
+      ],
+      "module": "RegularCoding",
+      "package": "Nonautomaticity",
+      "path": "RegularCoding.lean",
+      "reason": "TwoTapes",
+      "revision": null,
+      "role": "proof",
+      "sha256": "c96e33f96bcf25d356e471947106127eacb43d4ed609d9202324db275676078a"
+    },
+    {
+      "bundled": true,
+      "bytes": 3123,
+      "imports": [
+        "Words"
+      ],
+      "module": "ReversePaths",
+      "package": "Nonautomaticity",
+      "path": "ReversePaths.lean",
+      "reason": "Avoidance",
+      "revision": null,
+      "role": "proof",
+      "sha256": "dfbcb4fb15160bda89a493f38194ac706b9f50fa7fdefbd2571efd3e4382eca3"
+    },
+    {
+      "bundled": true,
+      "bytes": 3866,
+      "imports": [
+        "LineWords"
+      ],
+      "module": "Separated",
+      "package": "Nonautomaticity",
+      "path": "Separated.lean",
+      "reason": "Box",
+      "revision": null,
+      "role": "proof",
+      "sha256": "0bd3be0565094925caeba4f88916ea2ecd383e34cd3687d3bd2b3c3886cf38bf"
+    },
+    {
+      "bundled": true,
+      "bytes": 4696,
+      "imports": [
+        "EscapeNull"
+      ],
+      "module": "SimultaneousRecurrence",
+      "package": "Nonautomaticity",
+      "path": "SimultaneousRecurrence.lean",
+      "reason": "Obstruction",
+      "revision": null,
+      "role": "proof",
+      "sha256": "3c28c05ee992a5b862c5523b399e4f52f8274444424ff12c12ce35161719a695"
+    },
+    {
+      "bundled": true,
+      "bytes": 8360,
+      "imports": [
+        "CellSubdivision"
+      ],
+      "module": "SubdivisionStages",
+      "package": "Nonautomaticity",
+      "path": "SubdivisionStages.lean",
+      "reason": "FixerTower",
+      "revision": null,
+      "role": "proof",
+      "sha256": "ed4f0a7f2426f30f01291ce099e124b62fcddc29595cf37eab8780e5cd267da4"
+    },
+    {
+      "bundled": true,
+      "bytes": 1920,
+      "imports": [
+        "Endmarkers"
+      ],
+      "module": "SyncMachines",
+      "package": "Nonautomaticity",
+      "path": "SyncMachines.lean",
+      "reason": "Nonautomaticity",
+      "revision": null,
+      "role": "proof",
+      "sha256": "de7d523b3da7b83bc69b35dfa759eeda6099d888ccbf14b2f3ea2ae636b9b87b"
+    },
+    {
+      "bundled": true,
+      "bytes": 4716,
+      "imports": [
+        "Mathlib.Basic.Real.Basic",
+        "Mathlib.Data.Finsupp.Order",
+        "Mathlib.Data.Finset.Max",
+        "Mathlib.Tactic.NormNum"
+      ],
+      "module": "TauCeti.Algebra.BigOperators.Finset.LayerCake.Real",
+      "package": "TauCeti",
+      "path": "TauCeti/Algebra/BigOperators/Finset/LayerCake/Real.lean",
+      "reason": "TauCeti.GroupTheory.Amenable.LevelSet",
+      "revision": "d91980bdc255e6e50506be147ad9bcb88eb9fcc0",
+      "role": "proof",
+      "sha256": "a98f49b201050e667489b2ddaaf3c28234d145939b5cfc45a60f22c7fb39068b"
+    },
+    {
+      "bundled": true,
+      "bytes": 5116,
+      "imports": [
+        "Mathlib.Algebra.Group.Prod",
+        "Mathlib.Algebra.Group.Equiv.Basic",
+        "TauCeti.Logic.Equiv.Pi"
+      ],
+      "module": "TauCeti.Algebra.Group.Equiv.Pi",
+      "package": "TauCeti",
+      "path": "TauCeti/Algebra/Group/Equiv/Pi.lean",
+      "reason": "TauCeti.GroupTheory.Amenable.Prod",
+      "revision": "d91980bdc255e6e50506be147ad9bcb88eb9fcc0",
+      "role": "proof",
+      "sha256": "192c7e3d0ab40d550ce5b99c601f56a4e16b9484798efce2e867447c658f1501"
+    },
+    {
+      "bundled": true,
+      "bytes": 3813,
+      "imports": [
+        "Mathlib.Algebra.BigOperators.Ring.Finset",
+        "Mathlib.Algebra.Order.BigOperators.Group.Finset",
+        "Mathlib.Algebra.Order.Ring.Abs"
+      ],
+      "module": "TauCeti.Algebra.Order.BigOperators.Sum.UnitWeights",
+      "package": "TauCeti",
+      "path": "TauCeti/Algebra/Order/BigOperators/Sum/UnitWeights.lean",
+      "reason": "TauCeti.GroupTheory.Amenable.Average",
+      "revision": "d91980bdc255e6e50506be147ad9bcb88eb9fcc0",
+      "role": "proof",
+      "sha256": "ef14a2751a661326b5a4b7725b2f2b1d62b5b32b85f3ab642c53ec61a0cfce44"
+    },
+    {
+      "bundled": true,
+      "bytes": 3441,
+      "imports": [
+        "Mathlib.Analysis.LocallyConvex.WeakDual",
+        "Mathlib.Analysis.RCLike.Basic",
+        "TauCeti.Topology.Algebra.Module.Spaces.WeakDual"
+      ],
+      "module": "TauCeti.Analysis.LocallyConvex.WeakDual.Basic",
+      "package": "TauCeti",
+      "path": "TauCeti/Analysis/LocallyConvex/WeakDual/Basic.lean",
+      "reason": "PaperLib.GroupTheory.Amenable.FixedPoint",
+      "revision": "d91980bdc255e6e50506be147ad9bcb88eb9fcc0",
+      "role": "proof",
+      "sha256": "f5e982fc4005cb10c7d062b3e08bf459cea1c3986934e6126dde6ed813ec7502"
+    },
+    {
+      "bundled": true,
+      "bytes": 5798,
+      "imports": [
+        "Mathlib.Algebra.Order.Module.PositiveLinearMap",
+        "Mathlib.Analysis.Normed.Operator.Basic"
+      ],
+      "module": "TauCeti.Analysis.Normed.Order.PositiveLinearMap",
+      "package": "TauCeti",
+      "path": "TauCeti/Analysis/Normed/Order/PositiveLinearMap.lean",
+      "reason": "TauCeti.GroupTheory.Amenable.Mean",
+      "revision": "d91980bdc255e6e50506be147ad9bcb88eb9fcc0",
+      "role": "proof",
+      "sha256": "47603db3797889f8a0c4174e6ebda0fa8ffa1803caf0d08eca60aac99c158001"
+    },
+    {
+      "bundled": true,
+      "bytes": 1123,
+      "imports": [
+        "Mathlib.Basic.ENNReal.Real",
+        "Mathlib.Basic.ENNReal.Inv"
+      ],
+      "module": "TauCeti.Data.ENNReal.NatCastDiv",
+      "package": "TauCeti",
+      "path": "TauCeti/Data/ENNReal/NatCastDiv.lean",
+      "reason": "TauCeti.GroupTheory.Amenable.Foelner",
+      "revision": "d91980bdc255e6e50506be147ad9bcb88eb9fcc0",
+      "role": "proof",
+      "sha256": "4abed63bf6fa04b1938b7a8fd645551abce9a470bc17266929408d70f7f6a0d2"
+    },
+    {
+      "bundled": true,
+      "bytes": 2027,
+      "imports": [
+        "Mathlib.Algebra.Order.Interval.Finset.Basic",
+        "Mathlib.Data.Finset.SymmDiff",
+        "Mathlib.Data.Int.Interval",
+        "Mathlib.Algebra.Order.Group.Defs",
+        "Mathlib.Algebra.Order.Group.Int"
+      ],
+      "module": "TauCeti.Data.Int.Interval",
+      "package": "TauCeti",
+      "path": "TauCeti/Data/Int/Interval.lean",
+      "reason": "TauCeti.MeasureTheory.Group.Foelner.Int",
+      "revision": "d91980bdc255e6e50506be147ad9bcb88eb9fcc0",
+      "role": "proof",
+      "sha256": "0bbd0d01d8fca193fe99ffb5bfd8ff0a6339633e8b53742449e6961b4eaf0674"
+    },
+    {
+      "bundled": true,
+      "bytes": 4698,
+      "imports": [
+        "Mathlib.Data.Nat.Factorization.Basic",
+        "Mathlib.Algebra.BigOperators.Finsupp.Basic"
+      ],
+      "module": "TauCeti.Data.Nat.Factorization.MulDvd",
+      "package": "TauCeti",
+      "path": "TauCeti/Data/Nat/Factorization/MulDvd.lean",
+      "reason": "TauCeti.GroupTheory.OrderOfElement.Basic",
+      "revision": "d91980bdc255e6e50506be147ad9bcb88eb9fcc0",
+      "role": "proof",
+      "sha256": "b026e3a7795cb536d21a3609b58541cdb870ec8427f619939423014b0ef29452"
+    },
+    {
+      "bundled": true,
+      "bytes": 5324,
+      "imports": [
+        "TauCeti.GroupTheory.Amenable.Int",
+        "TauCeti.GroupTheory.Finiteness",
+        "TauCeti.GroupTheory.NoncommPiCoprod"
+      ],
+      "module": "TauCeti.GroupTheory.Amenable.Abelian",
+      "package": "TauCeti",
+      "path": "TauCeti/GroupTheory/Amenable/Abelian.lean",
+      "reason": "AmenableFixers",
+      "revision": "d91980bdc255e6e50506be147ad9bcb88eb9fcc0",
+      "role": "proof",
+      "sha256": "60583948ecb6d93939d9a5ab2dd9e888858c3655416f8cc86589e3823abcf771"
+    },
+    {
+      "bundled": true,
+      "bytes": 22412,
+      "imports": [
+        "TauCeti.GroupTheory.Amenable.DirectedUnion",
+        "TauCeti.GroupTheory.Amenable.DiscreteFoelner",
+        "TauCeti.GroupTheory.Amenable.Extension",
+        "TauCeti.GroupTheory.Amenable.Prod",
+        "Mathlib.Algebra.Group.TypeTags.Finite",
+        "TauCeti.Topology.Algebra.ContinuousMonoidHom.TypeTags",
+        "TauCeti.Topology.Algebra.ContinuousMulEquiv"
+      ],
+      "module": "TauCeti.GroupTheory.Amenable.Additive",
+      "package": "TauCeti",
+      "path": "TauCeti/GroupTheory/Amenable/Additive.lean",
+      "reason": "TauCeti.GroupTheory.Amenable.Int",
+      "revision": "d91980bdc255e6e50506be147ad9bcb88eb9fcc0",
+      "role": "proof",
+      "sha256": "97c75a0573844f68b8a954515aad30dbcf92259681b8ea366257ce6d7a162ec5"
+    },
+    {
+      "bundled": true,
+      "bytes": 10960,
+      "imports": [
+        "TauCeti.Algebra.Order.BigOperators.Sum.UnitWeights",
+        "TauCeti.GroupTheory.Amenable.Content",
+        "TauCeti.GroupTheory.Amenable.Finite",
+        "TauCeti.GroupTheory.Amenable.Foelner",
+        "TauCeti.GroupTheory.Amenable.WeakStar",
+        "TauCeti.MeasureTheory.Group.Foelner.AddContent"
+      ],
+      "module": "TauCeti.GroupTheory.Amenable.Average",
+      "package": "TauCeti",
+      "path": "TauCeti/GroupTheory/Amenable/Average.lean",
+      "reason": "TauCeti.GroupTheory.Amenable.DiscreteFoelner",
+      "revision": "d91980bdc255e6e50506be147ad9bcb88eb9fcc0",
+      "role": "proof",
+      "sha256": "70612b3537668b12b335fd95aea12a10f8a36f39f27d51d0396b3da048453a22"
+    },
+    {
+      "bundled": true,
+      "bytes": 8107,
+      "imports": [
+        "TauCeti.GroupTheory.Amenable.Mean",
+        "TauCeti.Topology.Algebra.Group.UCB.CompRight"
+      ],
+      "module": "TauCeti.GroupTheory.Amenable.Basic",
+      "package": "TauCeti",
+      "path": "TauCeti/GroupTheory/Amenable/Basic.lean",
+      "reason": "TauCeti.GroupTheory.Amenable.Finite",
+      "revision": "d91980bdc255e6e50506be147ad9bcb88eb9fcc0",
+      "role": "proof",
+      "sha256": "b7f14c0993a6c6cce29f4d8d7884b1c17d41763d7ce4f05e32abdc269eb85645"
+    },
+    {
+      "bundled": true,
+      "bytes": 11218,
+      "imports": [
+        "TauCeti.GroupTheory.Amenable.Discrete",
+        "TauCeti.GroupTheory.Amenable.Finite",
+        "TauCeti.Topology.ContinuousMap.Bounded.AddContent"
+      ],
+      "module": "TauCeti.GroupTheory.Amenable.Content",
+      "package": "TauCeti",
+      "path": "TauCeti/GroupTheory/Amenable/Content.lean",
+      "reason": "TauCeti.GroupTheory.Amenable.Average",
+      "revision": "d91980bdc255e6e50506be147ad9bcb88eb9fcc0",
+      "role": "proof",
+      "sha256": "5c76423cdab1b22dbb692011deed42fea94a89da6cbbd028b09b9a048e2f718e"
+    },
+    {
+      "bundled": true,
+      "bytes": 5849,
+      "imports": [
+        "TauCeti.GroupTheory.Amenable.Finite",
+        "TauCeti.GroupTheory.Amenable.WeakStar",
+        "TauCeti.Topology.Algebra.ContinuousMonoidHom.Basic",
+        "Mathlib.GroupTheory.Finiteness"
+      ],
+      "module": "TauCeti.GroupTheory.Amenable.DirectedUnion",
+      "package": "TauCeti",
+      "path": "TauCeti/GroupTheory/Amenable/DirectedUnion.lean",
+      "reason": "TauCeti.GroupTheory.Amenable.Additive",
+      "revision": "d91980bdc255e6e50506be147ad9bcb88eb9fcc0",
+      "role": "proof",
+      "sha256": "6355479ad0e823fdde7967d4a9b645c72054937414df05806c8782b3f67cae9c"
+    },
+    {
+      "bundled": true,
+      "bytes": 7360,
+      "imports": [
+        "TauCeti.GroupTheory.Amenable.Basic",
+        "TauCeti.Topology.Algebra.Group.UCB.Discrete"
+      ],
+      "module": "TauCeti.GroupTheory.Amenable.Discrete",
+      "package": "TauCeti",
+      "path": "TauCeti/GroupTheory/Amenable/Discrete.lean",
+      "reason": "TauCeti.GroupTheory.Amenable.Content",
+      "revision": "d91980bdc255e6e50506be147ad9bcb88eb9fcc0",
+      "role": "proof",
+      "sha256": "9795826c1e4da9d9c0d772aa5aa71cf665f75882e0653da53187ab44884adda0"
+    },
+    {
+      "bundled": true,
+      "bytes": 10599,
+      "imports": [
+        "TauCeti.GroupTheory.Amenable.Average",
+        "TauCeti.GroupTheory.Amenable.Reiter",
+        "TauCeti.GroupTheory.Amenable.Sequence",
+        "Mathlib.Analysis.Convex.Combination",
+        "Mathlib.Analysis.LocallyConvex.Separation",
+        "Mathlib.Analysis.Normed.Lp.lpSpace",
+        "TauCeti.Topology.Algebra.Group.UCB.Discrete"
+      ],
+      "module": "TauCeti.GroupTheory.Amenable.DiscreteFoelner",
+      "package": "TauCeti",
+      "path": "TauCeti/GroupTheory/Amenable/DiscreteFoelner.lean",
+      "reason": "TauCeti.GroupTheory.Amenable.Additive",
+      "revision": "d91980bdc255e6e50506be147ad9bcb88eb9fcc0",
+      "role": "proof",
+      "sha256": "259e010eea12379e71fe7865394031bdff4f915b00009d017cf696da08a1830e"
+    },
+    {
+      "bundled": true,
+      "bytes": 11832,
+      "imports": [
+        "Mathlib.GroupTheory.Index",
+        "Mathlib.GroupTheory.SemidirectProduct",
+        "TauCeti.GroupTheory.Amenable.Subgroup",
+        "TauCeti.GroupTheory.Amenable.Finite"
+      ],
+      "module": "TauCeti.GroupTheory.Amenable.Extension",
+      "package": "TauCeti",
+      "path": "TauCeti/GroupTheory/Amenable/Extension.lean",
+      "reason": "TauCeti.GroupTheory.Amenable.Additive",
+      "revision": "d91980bdc255e6e50506be147ad9bcb88eb9fcc0",
+      "role": "proof",
+      "sha256": "77eb8478659a35929783ca4464339c6127363e4ef9e2f9659b0250b08a508c53"
+    },
+    {
+      "bundled": true,
+      "bytes": 6014,
+      "imports": [
+        "Mathlib.Algebra.Order.BigOperators.Expect",
+        "TauCeti.GroupTheory.Amenable.Basic"
+      ],
+      "module": "TauCeti.GroupTheory.Amenable.Finite",
+      "package": "TauCeti",
+      "path": "TauCeti/GroupTheory/Amenable/Finite.lean",
+      "reason": "TauCeti.GroupTheory.Amenable.DirectedUnion",
+      "revision": "d91980bdc255e6e50506be147ad9bcb88eb9fcc0",
+      "role": "proof",
+      "sha256": "c31a1bf524f972d1e8e9392f8ee9ab26f85f0eebfb6a4fb0dc03f475dd4d2b48"
+    },
+    {
+      "bundled": true,
+      "bytes": 22739,
+      "imports": [
+        "Mathlib.Algebra.Group.Action.Pointwise.Finset",
+        "Mathlib.Algebra.Group.Action.TypeTags",
+        "Mathlib.Data.Finset.SymmDiff",
+        "Mathlib.MeasureTheory.Group.FoelnerFilter",
+        "Mathlib.MeasureTheory.Measure.Count",
+        "Mathlib.Algebra.Group.Equiv.TypeTags",
+        "TauCeti.Data.ENNReal.NatCastDiv",
+        "TauCeti.MeasureTheory.MeasurableSpace.TypeTags"
+      ],
+      "module": "TauCeti.GroupTheory.Amenable.Foelner",
+      "package": "TauCeti",
+      "path": "TauCeti/GroupTheory/Amenable/Foelner.lean",
+      "reason": "TauCeti.GroupTheory.Amenable.Average",
+      "revision": "d91980bdc255e6e50506be147ad9bcb88eb9fcc0",
+      "role": "proof",
+      "sha256": "9592a9c4f22ddd2826e3abe3dbb2c8c3f7018d23fb8c715c20619240a37ad7ec"
+    },
+    {
+      "bundled": true,
+      "bytes": 3322,
+      "imports": [
+        "TauCeti.GroupTheory.Amenable.Additive",
+        "TauCeti.MeasureTheory.Group.Foelner.Int"
+      ],
+      "module": "TauCeti.GroupTheory.Amenable.Int",
+      "package": "TauCeti",
+      "path": "TauCeti/GroupTheory/Amenable/Int.lean",
+      "reason": "TauCeti.GroupTheory.Amenable.Abelian",
+      "revision": "d91980bdc255e6e50506be147ad9bcb88eb9fcc0",
+      "role": "proof",
+      "sha256": "f88b3a9b74f2506e610d34ca65684b153124d417dd6ca58f34b4c0e357a7c9dc"
+    },
+    {
+      "bundled": true,
+      "bytes": 6014,
+      "imports": [
+        "Mathlib.Algebra.FiniteSupport.Defs",
+        "Mathlib.Algebra.Group.Pointwise.Finset.Scalar",
+        "Mathlib.Topology.Algebra.InfiniteSum.Real",
+        "TauCeti.Algebra.BigOperators.Finset.LayerCake.Real",
+        "Mathlib.Algebra.BigOperators.Group.Finset.Piecewise"
+      ],
+      "module": "TauCeti.GroupTheory.Amenable.LevelSet",
+      "package": "TauCeti",
+      "path": "TauCeti/GroupTheory/Amenable/LevelSet.lean",
+      "reason": "TauCeti.GroupTheory.Amenable.Reiter",
+      "revision": "d91980bdc255e6e50506be147ad9bcb88eb9fcc0",
+      "role": "proof",
+      "sha256": "aa3b1a7bce8f236b4420ef5c652b4c9da4b4d05a999542ac730f45857fc365dc"
+    },
+    {
+      "bundled": true,
+      "bytes": 8458,
+      "imports": [
+        "TauCeti.Analysis.Normed.Order.PositiveLinearMap",
+        "TauCeti.Topology.Algebra.Group.UCB.Basic"
+      ],
+      "module": "TauCeti.GroupTheory.Amenable.Mean",
+      "package": "TauCeti",
+      "path": "TauCeti/GroupTheory/Amenable/Mean.lean",
+      "reason": "TauCeti.GroupTheory.Amenable.Basic",
+      "revision": "d91980bdc255e6e50506be147ad9bcb88eb9fcc0",
+      "role": "proof",
+      "sha256": "262af9a1d27155eef94c374b36bc42e3d5f79037006db613f7ef6334c5cd8f9a"
+    },
+    {
+      "bundled": true,
+      "bytes": 7166,
+      "imports": [
+        "Mathlib.Data.Fintype.Option",
+        "TauCeti.GroupTheory.Amenable.Finite",
+        "TauCeti.Topology.Algebra.Group.UCB.Prod",
+        "TauCeti.Algebra.Group.Equiv.Pi"
+      ],
+      "module": "TauCeti.GroupTheory.Amenable.Prod",
+      "package": "TauCeti",
+      "path": "TauCeti/GroupTheory/Amenable/Prod.lean",
+      "reason": "TauCeti.GroupTheory.Amenable.Additive",
+      "revision": "d91980bdc255e6e50506be147ad9bcb88eb9fcc0",
+      "role": "proof",
+      "sha256": "4bb9d73462bd6d965cb729d868f3de90e736a26e76d6aa54054aac27971ce243"
+    },
+    {
+      "bundled": true,
+      "bytes": 5090,
+      "imports": [
+        "TauCeti.GroupTheory.Amenable.Foelner",
+        "TauCeti.GroupTheory.Amenable.LevelSet"
+      ],
+      "module": "TauCeti.GroupTheory.Amenable.Reiter",
+      "package": "TauCeti",
+      "path": "TauCeti/GroupTheory/Amenable/Reiter.lean",
+      "reason": "TauCeti.GroupTheory.Amenable.DiscreteFoelner",
+      "revision": "d91980bdc255e6e50506be147ad9bcb88eb9fcc0",
+      "role": "proof",
+      "sha256": "278ec9b3a6ac4886ba07c3145d20b7c9159d65d6980e748df4a0432434393ccd"
+    },
+    {
+      "bundled": true,
+      "bytes": 2481,
+      "imports": [
+        "TauCeti.GroupTheory.Amenable.Foelner",
+        "Mathlib.Order.Filter.AtTopBot.CountablyGenerated"
+      ],
+      "module": "TauCeti.GroupTheory.Amenable.Sequence",
+      "package": "TauCeti",
+      "path": "TauCeti/GroupTheory/Amenable/Sequence.lean",
+      "reason": "TauCeti.GroupTheory.Amenable.DiscreteFoelner",
+      "revision": "d91980bdc255e6e50506be147ad9bcb88eb9fcc0",
+      "role": "proof",
+      "sha256": "138e34138b48ab79bc726ba3408585a327c7c0a398dacc19c6c5a470f3fedf40"
+    },
+    {
+      "bundled": true,
+      "bytes": 2565,
+      "imports": [
+        "Mathlib.GroupTheory.Complement",
+        "TauCeti.GroupTheory.Amenable.Discrete"
+      ],
+      "module": "TauCeti.GroupTheory.Amenable.Subgroup",
+      "package": "TauCeti",
+      "path": "TauCeti/GroupTheory/Amenable/Subgroup.lean",
+      "reason": "TauCeti.GroupTheory.Amenable.Extension",
+      "revision": "d91980bdc255e6e50506be147ad9bcb88eb9fcc0",
+      "role": "proof",
+      "sha256": "a5397a8955140625fa627609741a4a38dd054f608674ba8bdf9b354a10bcf2d5"
+    },
+    {
+      "bundled": true,
+      "bytes": 10735,
+      "imports": [
+        "Mathlib.Analysis.Normed.Module.WeakDual",
+        "TauCeti.GroupTheory.Amenable.Basic"
+      ],
+      "module": "TauCeti.GroupTheory.Amenable.WeakStar",
+      "package": "TauCeti",
+      "path": "TauCeti/GroupTheory/Amenable/WeakStar.lean",
+      "reason": "TauCeti.GroupTheory.Amenable.DirectedUnion",
+      "revision": "d91980bdc255e6e50506be147ad9bcb88eb9fcc0",
+      "role": "proof",
+      "sha256": "54328e7e1876b4ce5e3bc7f4480dacf800c5687c63ecb939a0c38ea08199cae7"
+    },
+    {
+      "bundled": true,
+      "bytes": 15154,
+      "imports": [
+        "Mathlib.GroupTheory.Finiteness",
+        "Mathlib.GroupTheory.Torsion",
+        "Mathlib.GroupTheory.FiniteAbelian.Basic",
+        "Mathlib.Algebra.EuclideanDomain.Int",
+        "Mathlib.RingTheory.Noetherian.Basic",
+        "Mathlib.RingTheory.PrincipalIdealDomain"
+      ],
+      "module": "TauCeti.GroupTheory.Finiteness",
+      "package": "TauCeti",
+      "path": "TauCeti/GroupTheory/Finiteness.lean",
+      "reason": "TauCeti.GroupTheory.Amenable.Abelian",
+      "revision": "d91980bdc255e6e50506be147ad9bcb88eb9fcc0",
+      "role": "proof",
+      "sha256": "22d96148903b6930d925a47003b9685c960c34ece2ba9a2fd462fc627fbb4907"
+    },
+    {
+      "bundled": true,
+      "bytes": 20944,
+      "imports": [
+        "Mathlib.Algebra.Ring.Action.Submonoid",
+        "Mathlib.GroupTheory.GroupAction.FixingSubgroup",
+        "Mathlib.GroupTheory.GroupAction.Hom",
+        "Mathlib.GroupTheory.GroupAction.OfQuotient"
+      ],
+      "module": "TauCeti.GroupTheory.GroupAction.FixedPoints",
+      "package": "TauCeti",
+      "path": "TauCeti/GroupTheory/GroupAction/FixedPoints.lean",
+      "reason": "TauCeti.Topology.Algebra.ContinuousMonoidHom.Basic",
+      "revision": "d91980bdc255e6e50506be147ad9bcb88eb9fcc0",
+      "role": "proof",
+      "sha256": "67788314eb2da6a2ac9cc2f4fee2a540a7ea8ec6db20910dc7164c461d16e257"
+    },
+    {
+      "bundled": true,
+      "bytes": 16708,
+      "imports": [
+        "Mathlib.Algebra.Group.Equiv.TypeTags",
+        "Mathlib.Algebra.Group.Subgroup.ZPowers.Lemmas",
+        "Mathlib.GroupTheory.NoncommPiCoprod"
+      ],
+      "module": "TauCeti.GroupTheory.NoncommPiCoprod",
+      "package": "TauCeti",
+      "path": "TauCeti/GroupTheory/NoncommPiCoprod.lean",
+      "reason": "TauCeti.GroupTheory.Amenable.Abelian",
+      "revision": "d91980bdc255e6e50506be147ad9bcb88eb9fcc0",
+      "role": "proof",
+      "sha256": "a33fe07d7408dcd1d68a6c59c334a948f97175efc3f5df7ceeba3ba6786d7f0d"
+    },
+    {
+      "bundled": true,
+      "bytes": 17057,
+      "imports": [
+        "Mathlib.GroupTheory.OrderOfElement",
+        "Mathlib.Data.Nat.Totient",
+        "TauCeti.Data.Nat.Factorization.MulDvd",
+        "Mathlib.FieldTheory.Finite.Basic"
+      ],
+      "module": "TauCeti.GroupTheory.OrderOfElement.Basic",
+      "package": "TauCeti",
+      "path": "TauCeti/GroupTheory/OrderOfElement/Basic.lean",
+      "reason": "TauCeti.Topology.Algebra.ContinuousMonoidHom.Basic",
+      "revision": "d91980bdc255e6e50506be147ad9bcb88eb9fcc0",
+      "role": "proof",
+      "sha256": "eedd5677404a9394814d1639bf08646c0a96fc9c9864765de239ebb9d90ef72b"
+    },
+    {
+      "bundled": true,
+      "bytes": 1215,
+      "imports": [
+        "Mathlib.Logic.Equiv.Basic"
+      ],
+      "module": "TauCeti.Logic.Equiv.Pi",
+      "package": "TauCeti",
+      "path": "TauCeti/Logic/Equiv/Pi.lean",
+      "reason": "TauCeti.Algebra.Group.Equiv.Pi",
+      "revision": "d91980bdc255e6e50506be147ad9bcb88eb9fcc0",
+      "role": "proof",
+      "sha256": "7226a8159db091638f3a0a7f189f855cf4647eae4e6c8ca0e5c198a9336b5b2e"
+    },
+    {
+      "bundled": true,
+      "bytes": 3258,
+      "imports": [
+        "Mathlib.MeasureTheory.Group.FoelnerFilter",
+        "TauCeti.MeasureTheory.Measure.AddContent.Basic"
+      ],
+      "module": "TauCeti.MeasureTheory.Group.Foelner.AddContent",
+      "package": "TauCeti",
+      "path": "TauCeti/MeasureTheory/Group/Foelner/AddContent.lean",
+      "reason": "TauCeti.GroupTheory.Amenable.Average",
+      "revision": "d91980bdc255e6e50506be147ad9bcb88eb9fcc0",
+      "role": "proof",
+      "sha256": "aca1621d5327a1b80ab5655dd85f85a3e109044f8b827eb2410c46d8dcc6680b"
+    },
+    {
+      "bundled": true,
+      "bytes": 3155,
+      "imports": [
+        "Mathlib.Algebra.Group.Pointwise.Finset.Scalar",
+        "Mathlib.Analysis.SpecificLimits.Basic",
+        "Mathlib.MeasureTheory.Group.FoelnerFilter",
+        "Mathlib.MeasureTheory.Measure.Count",
+        "TauCeti.Data.Int.Interval"
+      ],
+      "module": "TauCeti.MeasureTheory.Group.Foelner.Int",
+      "package": "TauCeti",
+      "path": "TauCeti/MeasureTheory/Group/Foelner/Int.lean",
+      "reason": "TauCeti.GroupTheory.Amenable.Int",
+      "revision": "d91980bdc255e6e50506be147ad9bcb88eb9fcc0",
+      "role": "proof",
+      "sha256": "9f58288732ca77cb4ee10cfda3dc7d15bb532c3c885abd51a5b72d50e169b689"
+    },
+    {
+      "bundled": true,
+      "bytes": 6343,
+      "imports": [
+        "Mathlib.MeasureTheory.Integral.FinMeasAdditive",
+        "Mathlib.MeasureTheory.Measure.AddContent"
+      ],
+      "module": "TauCeti.MeasureTheory.Integral.AddContent",
+      "package": "TauCeti",
+      "path": "TauCeti/MeasureTheory/Integral/AddContent.lean",
+      "reason": "TauCeti.Topology.ContinuousMap.Bounded.AddContent",
+      "revision": "d91980bdc255e6e50506be147ad9bcb88eb9fcc0",
+      "role": "proof",
+      "sha256": "73dd11d9e2e53ccba9b930bb4344b6eaa2ca7b67ff5a8e5194b592328886604a"
+    },
+    {
+      "bundled": true,
+      "bytes": 11199,
+      "imports": [
+        "Mathlib.Algebra.Order.Module.PositiveLinearMap",
+        "Mathlib.Analysis.RCLike.ContinuousMap",
+        "Mathlib.MeasureTheory.Integral.Bochner.Basic",
+        "Mathlib.Topology.ContinuousMap.Compact",
+        "Mathlib.Topology.ContinuousMap.Ordered",
+        "Mathlib.MeasureTheory.Function.Holder",
+        "Mathlib.MeasureTheory.Function.LocallyIntegrable",
+        "Mathlib.Topology.ContinuousMap.ContinuousSqrt",
+        "Mathlib.MeasureTheory.Integral.Bochner.ContinuousLinearMap"
+      ],
+      "module": "TauCeti.MeasureTheory.Integral.ContinuousMap",
+      "package": "TauCeti",
+      "path": "TauCeti/MeasureTheory/Integral/ContinuousMap.lean",
+      "reason": "PaperLib.GroupTheory.Amenable.FixedPoint",
+      "revision": "d91980bdc255e6e50506be147ad9bcb88eb9fcc0",
+      "role": "proof",
+      "sha256": "84f87aac51346614352afcab99c95e25896ee689aa5a54ee9a7b087c690d6d15"
+    },
+    {
+      "bundled": true,
+      "bytes": 3451,
+      "imports": [
+        "Mathlib.MeasureTheory.Integral.RieszMarkovKakutani.Real"
+      ],
+      "module": "TauCeti.MeasureTheory.Integral.RieszMarkovKakutani.Compact",
+      "package": "TauCeti",
+      "path": "TauCeti/MeasureTheory/Integral/RieszMarkovKakutani/Compact.lean",
+      "reason": "PaperLib.GroupTheory.Amenable.FixedPoint",
+      "revision": "d91980bdc255e6e50506be147ad9bcb88eb9fcc0",
+      "role": "proof",
+      "sha256": "bb3cdf00cd93e7072f70c779979940ca7c34437224c9c9ab982429de8735d118"
+    },
+    {
+      "bundled": true,
+      "bytes": 1841,
+      "imports": [
+        "Mathlib.MeasureTheory.MeasurableSpace.Constructions"
+      ],
+      "module": "TauCeti.MeasureTheory.MeasurableSpace.TypeTags",
+      "package": "TauCeti",
+      "path": "TauCeti/MeasureTheory/MeasurableSpace/TypeTags.lean",
+      "reason": "TauCeti.GroupTheory.Amenable.Foelner",
+      "revision": "d91980bdc255e6e50506be147ad9bcb88eb9fcc0",
+      "role": "proof",
+      "sha256": "81abc256c747f57e04a6710109f710d2629d101fbb2d340e4c3841e67dfe7c4a"
+    },
+    {
+      "bundled": true,
+      "bytes": 14949,
+      "imports": [
+        "Mathlib.GroupTheory.GroupAction.Pointwise",
+        "Mathlib.MeasureTheory.Measure.AddContent",
+        "Mathlib.MeasureTheory.OuterMeasure.AE"
+      ],
+      "module": "TauCeti.MeasureTheory.Measure.AddContent.Basic",
+      "package": "TauCeti",
+      "path": "TauCeti/MeasureTheory/Measure/AddContent/Basic.lean",
+      "reason": "TauCeti.Topology.ContinuousMap.Bounded.AddContent",
+      "revision": "d91980bdc255e6e50506be147ad9bcb88eb9fcc0",
+      "role": "proof",
+      "sha256": "0f339b7fced0a7a5a750ea5c7d130250a2d4ef9b1a33ce74003c384222a6be82"
+    },
+    {
+      "bundled": true,
+      "bytes": 25575,
+      "imports": [
+        "Mathlib.Topology.Algebra.ContinuousMonoidHom",
+        "Mathlib.Topology.Algebra.Group.Quotient",
+        "Mathlib.Analysis.Complex.Basic",
+        "TauCeti.Topology.Algebra.Group.Units",
+        "TauCeti.GroupTheory.GroupAction.FixedPoints",
+        "TauCeti.GroupTheory.OrderOfElement.Basic",
+        "Mathlib.RingTheory.RootsOfUnity.Basic"
+      ],
+      "module": "TauCeti.Topology.Algebra.ContinuousMonoidHom.Basic",
+      "package": "TauCeti",
+      "path": "TauCeti/Topology/Algebra/ContinuousMonoidHom/Basic.lean",
+      "reason": "TauCeti.GroupTheory.Amenable.DirectedUnion",
+      "revision": "d91980bdc255e6e50506be147ad9bcb88eb9fcc0",
+      "role": "proof",
+      "sha256": "e21ba96f1a5b1cfd20c49e28ea57a73d2925a037f39cefbd2633c554ace9f85a"
+    },
+    {
+      "bundled": true,
+      "bytes": 5951,
+      "imports": [
+        "Mathlib.Algebra.Group.Subgroup.Lattice",
+        "Mathlib.Algebra.Group.TypeTags.Hom",
+        "Mathlib.Topology.Algebra.ContinuousMonoidHom",
+        "Mathlib.Topology.Constructions"
+      ],
+      "module": "TauCeti.Topology.Algebra.ContinuousMonoidHom.TypeTags",
+      "package": "TauCeti",
+      "path": "TauCeti/Topology/Algebra/ContinuousMonoidHom/TypeTags.lean",
+      "reason": "TauCeti.GroupTheory.Amenable.Additive",
+      "revision": "d91980bdc255e6e50506be147ad9bcb88eb9fcc0",
+      "role": "proof",
+      "sha256": "8eae3672a218464f8bfe69cf47197012d4d596bc7903222786a549e1aa568b4f"
+    },
+    {
+      "bundled": true,
+      "bytes": 9322,
+      "imports": [
+        "Mathlib.Topology.Algebra.ContinuousMonoidHom",
+        "Mathlib.Topology.Constructions",
+        "Mathlib.Algebra.Group.Equiv.TypeTags",
+        "Mathlib.Algebra.Group.ULift"
+      ],
+      "module": "TauCeti.Topology.Algebra.ContinuousMulEquiv",
+      "package": "TauCeti",
+      "path": "TauCeti/Topology/Algebra/ContinuousMulEquiv.lean",
+      "reason": "TauCeti.GroupTheory.Amenable.Additive",
+      "revision": "d91980bdc255e6e50506be147ad9bcb88eb9fcc0",
+      "role": "proof",
+      "sha256": "21f041cc31cf138ecc487d80ed7f0dd0ee817e29f87e23da602b65be22905e5c"
+    },
+    {
+      "bundled": true,
+      "bytes": 14588,
+      "imports": [
+        "Mathlib.Algebra.Order.Monoid.Submonoid",
+        "Mathlib.Analysis.Normed.Module.Basic",
+        "Mathlib.Analysis.Normed.Order.Lattice",
+        "Mathlib.Topology.Algebra.IsUniformGroup.Defs",
+        "Mathlib.Topology.ContinuousMap.Bounded.Normed",
+        "Mathlib.Topology.UniformSpace.HeineCantor",
+        "TauCeti.Topology.ContinuousMap.Bounded.Normed"
+      ],
+      "module": "TauCeti.Topology.Algebra.Group.UCB.Basic",
+      "package": "TauCeti",
+      "path": "TauCeti/Topology/Algebra/Group/UCB/Basic.lean",
+      "reason": "TauCeti.GroupTheory.Amenable.Mean",
+      "revision": "d91980bdc255e6e50506be147ad9bcb88eb9fcc0",
+      "role": "proof",
+      "sha256": "85ed828211ca02c806c17aade76468fbd9ee3c596958460ac00bfd1cad2f1eb7"
+    },
+    {
+      "bundled": true,
+      "bytes": 6076,
+      "imports": [
+        "Mathlib.Topology.Algebra.ContinuousMonoidHom",
+        "TauCeti.Topology.Algebra.Group.UCB.Translation"
+      ],
+      "module": "TauCeti.Topology.Algebra.Group.UCB.CompRight",
+      "package": "TauCeti",
+      "path": "TauCeti/Topology/Algebra/Group/UCB/CompRight.lean",
+      "reason": "TauCeti.GroupTheory.Amenable.Basic",
+      "revision": "d91980bdc255e6e50506be147ad9bcb88eb9fcc0",
+      "role": "proof",
+      "sha256": "08f62a105ef64029052acc4b5ff7ec6f79b1962c4bd99111d799baa0660d40bb"
+    },
+    {
+      "bundled": true,
+      "bytes": 6055,
+      "imports": [
+        "Mathlib.Topology.Algebra.Group.ContinuousInv",
+        "TauCeti.Topology.Algebra.Group.UCB.CompRight"
+      ],
+      "module": "TauCeti.Topology.Algebra.Group.UCB.Discrete",
+      "package": "TauCeti",
+      "path": "TauCeti/Topology/Algebra/Group/UCB/Discrete.lean",
+      "reason": "TauCeti.GroupTheory.Amenable.Discrete",
+      "revision": "d91980bdc255e6e50506be147ad9bcb88eb9fcc0",
+      "role": "proof",
+      "sha256": "0e74b27f3daac7c5666f4df9fd8b31e5243286c54636e54f9c62d386a858617a"
+    },
+    {
+      "bundled": true,
+      "bytes": 8843,
+      "imports": [
+        "TauCeti.Topology.Algebra.Group.UCB.CompRight"
+      ],
+      "module": "TauCeti.Topology.Algebra.Group.UCB.Prod",
+      "package": "TauCeti",
+      "path": "TauCeti/Topology/Algebra/Group/UCB/Prod.lean",
+      "reason": "TauCeti.GroupTheory.Amenable.Prod",
+      "revision": "d91980bdc255e6e50506be147ad9bcb88eb9fcc0",
+      "role": "proof",
+      "sha256": "3ce8bc47b96752d637784fd8ff401eeb3830cfa94d5e7db9778696fc7c5347cf"
+    },
+    {
+      "bundled": true,
+      "bytes": 11556,
+      "imports": [
+        "Mathlib.Analysis.Normed.Operator.LinearIsometry",
+        "TauCeti.Topology.Algebra.Group.UCB.Basic",
+        "TauCeti.Topology.ContinuousMap.Bounded.Normed"
+      ],
+      "module": "TauCeti.Topology.Algebra.Group.UCB.Translation",
+      "package": "TauCeti",
+      "path": "TauCeti/Topology/Algebra/Group/UCB/Translation.lean",
+      "reason": "TauCeti.Topology.Algebra.Group.UCB.CompRight",
+      "revision": "d91980bdc255e6e50506be147ad9bcb88eb9fcc0",
+      "role": "proof",
+      "sha256": "f3b03a6ba0cae93949863790d08d55eee6e028b3695f4339feed889331396ecd"
+    },
+    {
+      "bundled": true,
+      "bytes": 5193,
+      "imports": [
+        "Mathlib.Topology.Algebra.GroupWithZero",
+        "Mathlib.Topology.Algebra.Group.Units"
+      ],
+      "module": "TauCeti.Topology.Algebra.Group.Units",
+      "package": "TauCeti",
+      "path": "TauCeti/Topology/Algebra/Group/Units.lean",
+      "reason": "TauCeti.Topology.Algebra.ContinuousMonoidHom.Basic",
+      "revision": "d91980bdc255e6e50506be147ad9bcb88eb9fcc0",
+      "role": "proof",
+      "sha256": "6ba392bc02c996ebe887d72b05acd6041f17a3c61cddff0e7037b13cf6df588c"
+    },
+    {
+      "bundled": true,
+      "bytes": 2523,
+      "imports": [
+        "Mathlib.Topology.Algebra.Module.Spaces.WeakDual"
+      ],
+      "module": "TauCeti.Topology.Algebra.Module.Spaces.WeakDual",
+      "package": "TauCeti",
+      "path": "TauCeti/Topology/Algebra/Module/Spaces/WeakDual.lean",
+      "reason": "TauCeti.Analysis.LocallyConvex.WeakDual.Basic",
+      "revision": "d91980bdc255e6e50506be147ad9bcb88eb9fcc0",
+      "role": "proof",
+      "sha256": "1cd7e917a2c7163d384e3a5b96223dc2c72349a257028c98ca9d4a5aab8ef1b6"
+    },
+    {
+      "bundled": true,
+      "bytes": 11008,
+      "imports": [
+        "Mathlib.Topology.ContinuousMap.Bounded.Normed",
+        "Mathlib.Algebra.Order.Module.PositiveLinearMap",
+        "Mathlib.Analysis.Normed.Operator.Extend",
+        "TauCeti.Analysis.Normed.Order.PositiveLinearMap",
+        "TauCeti.MeasureTheory.Integral.AddContent",
+        "TauCeti.MeasureTheory.Measure.AddContent.Basic",
+        "TauCeti.Topology.ContinuousMap.Bounded.SimpleFunc"
+      ],
+      "module": "TauCeti.Topology.ContinuousMap.Bounded.AddContent",
+      "package": "TauCeti",
+      "path": "TauCeti/Topology/ContinuousMap/Bounded/AddContent.lean",
+      "reason": "TauCeti.GroupTheory.Amenable.Content",
+      "revision": "d91980bdc255e6e50506be147ad9bcb88eb9fcc0",
+      "role": "proof",
+      "sha256": "34a284e74a45fb86be5bb49b50947cc04c61e74fdae30d8ba27bce4cafe43019"
+    },
+    {
+      "bundled": true,
+      "bytes": 15191,
+      "imports": [
+        "Mathlib.Analysis.Normed.Operator.BoundedLinearMaps",
+        "Mathlib.Analysis.Normed.Operator.LinearIsometry",
+        "Mathlib.Topology.ContinuousMap.Bounded.Normed"
+      ],
+      "module": "TauCeti.Topology.ContinuousMap.Bounded.Normed",
+      "package": "TauCeti",
+      "path": "TauCeti/Topology/ContinuousMap/Bounded/Normed.lean",
+      "reason": "TauCeti.Topology.Algebra.Group.UCB.Basic",
+      "revision": "d91980bdc255e6e50506be147ad9bcb88eb9fcc0",
+      "role": "proof",
+      "sha256": "ea79e0b0427648a74f6bf1cd7fb20eacf801b2c6ef84da67f60a326ff492bec3"
+    },
+    {
+      "bundled": true,
+      "bytes": 4307,
+      "imports": [
+        "Mathlib.MeasureTheory.Function.SimpleFunc",
+        "TauCeti.Topology.ContinuousMap.Bounded.Normed"
+      ],
+      "module": "TauCeti.Topology.ContinuousMap.Bounded.SimpleFunc",
+      "package": "TauCeti",
+      "path": "TauCeti/Topology/ContinuousMap/Bounded/SimpleFunc.lean",
+      "reason": "TauCeti.Topology.ContinuousMap.Bounded.AddContent",
+      "revision": "d91980bdc255e6e50506be147ad9bcb88eb9fcc0",
+      "role": "proof",
+      "sha256": "ecc37df5d7db36cf928ad8116aaacddbae18728002256ca39e86e00c11c3c398"
+    },
+    {
+      "bundled": true,
+      "bytes": 21106,
+      "imports": [
+        "Mathlib.Data.Stream.Init",
+        "Mathlib.MeasureTheory.MeasurableSpace.Constructions",
+        "Mathlib.Topology.MetricSpace.PiNat",
+        "Mathlib.Topology.LocallyConstant.Basic"
+      ],
+      "module": "TauCeti.Topology.Instances.CantorSpace",
+      "package": "TauCeti",
+      "path": "TauCeti/Topology/Instances/CantorSpace.lean",
+      "reason": "PaperLib.GroupTheory.Thompson.BinaryTree",
+      "revision": "d91980bdc255e6e50506be147ad9bcb88eb9fcc0",
+      "role": "proof",
+      "sha256": "25b0a4cd46774c60e75102810c390e7d6902aaed18a1adc215ecdff39eae9f86"
+    },
+    {
+      "bundled": true,
+      "bytes": 19662,
+      "imports": [
+        "AsyncMachines"
+      ],
+      "module": "TextbookAutomaticity",
+      "package": "Nonautomaticity",
+      "path": "TextbookAutomaticity.lean",
+      "reason": "Nonautomaticity",
+      "revision": null,
+      "role": "proof",
+      "sha256": "e07044643b157cc3325f9b121081cc6a5d1f40034ef7bc9d663f9fac08b6f0f4"
+    },
+    {
+      "bundled": true,
+      "bytes": 5124,
+      "imports": [
+        "LineWords"
+      ],
+      "module": "Tiles",
+      "package": "Nonautomaticity",
+      "path": "Tiles.lean",
+      "reason": "PumpGeometry",
+      "revision": null,
+      "role": "proof",
+      "sha256": "a4e531801edb5510cbebda903adfc1105a0c5dc0865b5085e4106bc02fe2ae69"
+    },
+    {
+      "bundled": true,
+      "bytes": 5087,
+      "imports": [
+        "IntervalRestrictions"
+      ],
+      "module": "TranslationBarriers",
+      "package": "Nonautomaticity",
+      "path": "TranslationBarriers.lean",
+      "reason": "FinitePrefixRange",
+      "revision": null,
+      "role": "proof",
+      "sha256": "dfa8a324da36e57c3ba3fa620906d807de886398f00ad8e2316d9a7eb37963dc"
+    },
+    {
+      "bundled": true,
+      "bytes": 3117,
+      "imports": [
+        "Avoidance",
+        "Pumping"
+      ],
+      "module": "Trim",
+      "package": "Nonautomaticity",
+      "path": "Trim.lean",
+      "reason": "LineWords",
+      "revision": null,
+      "role": "proof",
+      "sha256": "39ce8009c23ea196e315cf4f932b39219fc69bf56d1be2ccf3674a2967eb9afa"
+    },
+    {
+      "bundled": true,
+      "bytes": 3956,
+      "imports": [
+        "RegularCoding"
+      ],
+      "module": "TwoTapes",
+      "package": "Nonautomaticity",
+      "path": "TwoTapes.lean",
+      "reason": "FiniteNames",
+      "revision": null,
+      "role": "proof",
+      "sha256": "ca94fc4b8873732cd16fd84c6429b461e63405f7cf5501b29b926ce89aabe0ee"
+    },
+    {
+      "bundled": true,
+      "bytes": 9915,
+      "imports": [
+        "Cocycle"
+      ],
+      "module": "UnitGaps",
+      "package": "Nonautomaticity",
+      "path": "UnitGaps.lean",
+      "reason": "CellSubdivision",
+      "revision": null,
+      "role": "proof",
+      "sha256": "0d1607f230b635ac0ce8651564221f82bdb6caeb79238ddba453029eb79f6fe3"
+    },
+    {
+      "bundled": true,
+      "bytes": 2304,
+      "imports": [
+        "ReversePaths",
+        "Mathlib.Data.Set.Finite.List"
+      ],
+      "module": "WordBalls",
+      "package": "Nonautomaticity",
+      "path": "WordBalls.lean",
+      "reason": "Proposition",
+      "revision": null,
+      "role": "proof",
+      "sha256": "7f0f2bab3a8987a58dff26f9b87adc8778ad2df09395d124b69181140d23aa92"
+    },
+    {
+      "bundled": true,
+      "bytes": 4353,
+      "imports": [
+        "Mathlib.Data.Finset.Lattice.Fold",
+        "Mathlib.Computability.DFA",
+        "Mathlib.Algebra.BigOperators.Group.List.Basic",
+        "Mathlib.Data.Fintype.Prod",
+        "Mathlib.Data.Set.Finite.Basic",
+        "Mathlib.Data.Fintype.Pigeonhole",
+        "Mathlib.Tactic.Group"
+      ],
+      "module": "Words",
+      "package": "Nonautomaticity",
+      "path": "Words.lean",
+      "reason": "ReversePaths",
+      "revision": null,
+      "role": "proof",
+      "sha256": "93f9a335f8b7ea9ae88225d1f637a9f23d0d44a38125688deeb2c1b4c7e5495e"
+    }
+  ],
+  "packages": {
+    "FReal": {
+      "bundled": true,
+      "bytes": 63506,
+      "modules": 13
+    },
+    "FormalPapers": {
+      "bundled": true,
+      "bytes": 979531,
+      "modules": 20
+    },
+    "Nonautomaticity": {
+      "bundled": true,
+      "bytes": 296215,
+      "modules": 76
+    },
+    "TauCeti": {
+      "bundled": true,
+      "bytes": 461545,
+      "modules": 53
+    }
+  }
+}
